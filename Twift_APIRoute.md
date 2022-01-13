@@ -59,3 +59,9 @@ case followers(_ userId: User.ID)
 ``` swift
 case deleteFollow(sourceUserId: User.ID, targetUserId: User.ID)
 ```
+
+### `blocking`
+
+``` swift
+case blocking(_ userId: User.ID)
+```

@@ -64,6 +64,7 @@
   - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to follow another user.
   - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
+  - [getBlockedUsers(for:​userFields:​tweetFields:​)](./getBlockedUsers\(for_userFields_tweetFields_\))
   - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
     Request user credentials by presenting Twitter's web-based authentication flow
 
