@@ -1,6 +1,5 @@
 # getUsers(\_:userFields:tweetFields:)
 
-Equivalent to `GET /2/users`.
 Returns a variety of information about one or more users specified by the requested IDs.
 
 ``` swift
@@ -9,6 +8,8 @@ public func getUsers(_ userIds: [User.ID],
                        tweetFields: [Tweet.Fields] = []
   )
 ```
+
+Equivalent to `GET /2/users`.
 
 ## Parameters
 

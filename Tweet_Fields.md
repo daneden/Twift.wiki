@@ -1,511 +1,131 @@
 # Tweet.Fields
 
 ``` swift
-public enum Fields: String, Codable, MappedKeyPath 
+public enum Fields: String, Codable 
 ```
 
 ## Inheritance
 
-`Codable`, [`MappedKeyPath`](./MappedKeyPath), `String`
+`Codable`, `String`
 
 ## Enumeration Cases
 
-### `non_public_metrics`
+### `attachments`
 
 ``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `lang`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `id`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `source`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `created_at`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `withheld`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `text`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
+case attachments
 ```
 
 ### `author_id`
 
 ``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `public_metrics`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `promoted_metrics`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
+case author_id
 ```
 
 ### `context_annotations`
 
 ``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `organic_metrics`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `entities`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `referenced_tweets`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `geo`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `reply_settings`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `in_reply_to_user_id`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
-```
-
-### `possibly_sensitive`
-
-``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
+case context_annotations
 ```
 
 ### `conversation_id`
 
 ``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
+case conversation_id
 ```
 
-### `attachments`
+### `created_at`
 
 ``` swift
-case attachments,
-         author_id,
-         context_annotations,
-         conversation_id,
-         created_at,
-         entities,
-         geo,
-         id,
-         in_reply_to_user_id,
-         lang,
-         non_public_metrics,
-         public_metrics,
-         organic_metrics,
-         promoted_metrics,
-         possibly_sensitive,
-         referenced_tweets,
-         reply_settings,
-         source,
-         text,
-         withheld
+case created_at
+```
+
+### `entities`
+
+``` swift
+case entities
+```
+
+### `geo`
+
+``` swift
+case geo
+```
+
+### `id`
+
+``` swift
+case id
+```
+
+### `in_reply_to_user_id`
+
+``` swift
+case in_reply_to_user_id
+```
+
+### `lang`
+
+``` swift
+case lang
+```
+
+### `non_public_metrics`
+
+``` swift
+case non_public_metrics
+```
+
+### `public_metrics`
+
+``` swift
+case public_metrics
+```
+
+### `organic_metrics`
+
+``` swift
+case organic_metrics
+```
+
+### `promoted_metrics`
+
+``` swift
+case promoted_metrics
+```
+
+### `possibly_sensitive`
+
+``` swift
+case possibly_sensitive
+```
+
+### `referenced_tweets`
+
+``` swift
+case referenced_tweets
+```
+
+### `reply_settings`
+
+``` swift
+case reply_settings
+```
+
+### `source`
+
+``` swift
+case source
+```
+
+### `text`
+
+``` swift
+case text
+```
+
+### `withheld`
+
+``` swift
+case withheld
 ```

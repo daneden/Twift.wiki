@@ -1,6 +1,5 @@
 # getUsersBy(usernames:userFields:tweetFields:)
 
-Equivalent to `GET /2/users/by`.
 Returns a variety of information about one or more users specified by the requested usernames (handles).
 
 ``` swift
@@ -9,6 +8,8 @@ public func getUsersBy(usernames: [String],
                 tweetFields: [Tweet.Fields] = []
   )
 ```
+
+Equivalent to `GET /2/users/by`.
 
 ## Parameters
 

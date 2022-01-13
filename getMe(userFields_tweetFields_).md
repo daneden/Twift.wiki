@@ -1,6 +1,5 @@
 # getMe(userFields:tweetFields:)
 
-Equivalent to `GET /2/users/me`.
 Returns a variety of information about the currently-authenticated user
 
 ``` swift
@@ -9,6 +8,8 @@ public func getMe(userFields: [User.Fields] = [],
   )
 ```
 
+Equivalent to `GET /2/users/me`.
+
 ## Parameters
 
   - userFields: This fields parameter enables you to select which specific user fields will deliver with each returned users objects. These specified user fields will display directly in the returned user struct.
@@ -16,4 +17,4 @@ public func getMe(userFields: [User.Fields] = [],
 
 ## Returns
 
-A Twitter API response object containing the User and any pinned tweets
+A Twitter API response object containing the `User` and any pinned tweets

@@ -1,115 +1,59 @@
 # Tweet.Expansions
 
 ``` swift
-public enum Expansions: String, Codable, MappedKeyPath 
+public enum Expansions: String, Codable 
 ```
 
 ## Inheritance
 
-`Codable`, [`MappedKeyPath`](./MappedKeyPath), `String`
+`Codable`, `String`
 
 ## Enumeration Cases
-
-### `in_reply_to_user_id`
-
-``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
-```
-
-### `referencedTweetAuthorIds`
-
-``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
-```
-
-### `placeId`
-
-``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
-```
 
 ### `pollIds`
 
 ``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
-```
-
-### `referencedTweetIds`
-
-``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
-```
-
-### `mentionedUsers`
-
-``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
+case pollIds = "attachments.poll_ids"
 ```
 
 ### `mediaKeys`
 
 ``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
+case mediaKeys = "attachments.media_keys"
 ```
 
 ### `author_id`
 
 ``` swift
-case pollIds = "attachments.poll_ids",
-         mediaKeys = "attachments.media_keys",
-         author_id,
-         mentionedUsers = "entities.mentions.username",
-         placeId = "geo.place_id",
-         in_reply_to_user_id,
-         referencedTweetIds = "referenced_tweets.id",
-         referencedTweetAuthorIds = "referenced_tweets.id.author_id"
+case author_id
+```
+
+### `mentionedUsers`
+
+``` swift
+case mentionedUsers = "entities.mentions.username"
+```
+
+### `placeId`
+
+``` swift
+case placeId = "geo.place_id"
+```
+
+### `in_reply_to_user_id`
+
+``` swift
+case in_reply_to_user_id
+```
+
+### `referencedTweetIds`
+
+``` swift
+case referencedTweetIds = "referenced_tweets.id"
+```
+
+### `referencedTweetAuthorIds`
+
+``` swift
+case referencedTweetAuthorIds = "referenced_tweets.id.author_id"
 ```

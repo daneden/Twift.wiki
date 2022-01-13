@@ -1,7 +1,6 @@
 # getFollowers(\_:userFields:tweetFields:paginationToken:maxResults:)
 
-Equivalent to `GET /2/users/:​id/followers`.
-Returns a list of users who are followers of the specified user ID
+Returns a list of users who are followers of the specified user ID.
 
 ``` swift
 public func getFollowers(_ userId: User.ID,
@@ -11,6 +10,8 @@ public func getFollowers(_ userId: User.ID,
                            maxResults: Int = 100
   )
 ```
+
+Equivalent to `GET /2/users/:id/followers`.
 
 ## Parameters
 

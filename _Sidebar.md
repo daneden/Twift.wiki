@@ -1,9 +1,8 @@
 <details>
 <summary>Types</summary>
 
-  - [HTTPMethod](./HTTPMethod)
+  - [FollowResponse](./FollowResponse)
   - [Meta](./Meta)
-  - [OAuthHelper](./OAuthHelper)
   - [OAuthToken](./OAuthToken)
   - [Tweet](./Tweet)
   - [Tweet.AnnotationEntity](./Tweet.AnnotationEntity)
@@ -22,6 +21,7 @@
   - [Tweet.TagEntity](./Tweet.TagEntity)
   - [Tweet.URLEntity](./Tweet.URLEntity)
   - [Tweet.WithheldInformation](./Tweet.WithheldInformation)
+  - [Twift.APIRoute](./Twift.APIRoute)
   - [TwiftError](./TwiftError)
   - [TwitterAPIData](./TwitterAPIData)
   - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes)
@@ -62,6 +62,7 @@
 <details>
 <summary>Global Functions</summary>
 
+  - [followUser(sourceUserId:targetUserId:)](./followUser\(sourceUserId_targetUserId_\))
   - [getFollowers(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowers\(__userFields_tweetFields_paginationToken_maxResults_\))
   - [getFollowing(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowing\(__userFields_tweetFields_paginationToken_maxResults_\))
   - [getMe(userFields:tweetFields:)](./getMe\(userFields_tweetFields_\))
@@ -70,6 +71,7 @@
   - [getUsers(\_:userFields:tweetFields:)](./getUsers\(__userFields_tweetFields_\))
   - [getUsersBy(usernames:userFields:tweetFields:)](./getUsersBy\(usernames_userFields_tweetFields_\))
   - [requestUserCredentials(presentationContextProvider:callbackURL:with:)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\))
+  - [unfollowUser(sourceUserId:targetUserId:)](./unfollowUser\(sourceUserId_targetUserId_\))
 
 </details>
 
@@ -77,6 +79,5 @@
 <summary>Extensions</summary>
 
   - [Twift](./Twift)
-  - [URLRequest](./URLRequest)
 
 </details>

@@ -1,7 +1,6 @@
 # Types
 
-  - [OAuthHelper](./OAuthHelper)
-  - [HTTPMethod](./HTTPMethod)
+  - [Twift.APIRoute](./Twift_APIRoute)
   - [TwiftError](./TwiftError)
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience)
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType)
@@ -15,6 +14,7 @@
   - [TwitterAPIDataIncludesAndMeta](./TwitterAPIDataIncludesAndMeta)
   - [Meta](./Meta)
   - [TwitterAPIError](./TwitterAPIError)
+  - [FollowResponse](./FollowResponse)
   - [Tweet](./Tweet)
   - [Tweet.WithheldInformation](./Tweet_WithheldInformation)
   - [Tweet.Attachments](./Tweet_Attachments)
@@ -48,26 +48,22 @@
 # Global Functions
 
   - [getUser(\_:​userFields:​tweetFields:​)](./getUser\(__userFields_tweetFields_\)):
-    Equivalent to `GET /2/users/:id`.
     Returns a variety of information about a single user specified by the requested ID.
   - [getUserBy(username:​userFields:​tweetFields:​)](./getUserBy\(username_userFields_tweetFields_\)):
-    Equivalent to `GET /2/users/by/username/:username`.
     Returns a variety of information about a single user specified by the requested username.
   - [getMe(userFields:​tweetFields:​)](./getMe\(userFields_tweetFields_\)):
-    Equivalent to `GET /2/users/me`.
     Returns a variety of information about the currently-authenticated user
   - [getUsers(\_:​userFields:​tweetFields:​)](./getUsers\(__userFields_tweetFields_\)):
-    Equivalent to `GET /2/users`.
     Returns a variety of information about one or more users specified by the requested IDs.
   - [getUsersBy(usernames:​userFields:​tweetFields:​)](./getUsersBy\(usernames_userFields_tweetFields_\)):
-    Equivalent to `GET /2/users/by`.
     Returns a variety of information about one or more users specified by the requested usernames (handles).
   - [getFollowing(\_:​userFields:​tweetFields:​paginationToken:​maxResults:​)](./getFollowing\(__userFields_tweetFields_paginationToken_maxResults_\)):
-    Equivalent to `GET /2/users/:id/following`.
-    Returns a list of users the specified user ID is following
+    Returns a list of users the specified user ID is following.
   - [getFollowers(\_:​userFields:​tweetFields:​paginationToken:​maxResults:​)](./getFollowers\(__userFields_tweetFields_paginationToken_maxResults_\)):
-    Equivalent to `GET /2/users/:id/followers`.
-    Returns a list of users who are followers of the specified user ID
+    Returns a list of users who are followers of the specified user ID.
+  - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
+    Allows a user ID to follow another user.
+  - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
   - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
     Request user credentials by presenting Twitter's web-based authentication flow
 
@@ -79,4 +75,3 @@
 # Extensions
 
   - [Twift](./Twift)
-  - [URLRequest](./URLRequest)
