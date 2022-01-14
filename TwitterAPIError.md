@@ -1,12 +1,12 @@
 # TwitterAPIError
 
 ``` swift
-public struct TwitterAPIError: Codable, Error 
+public struct TwitterAPIError: Codable, Error, Hashable 
 ```
 
 ## Inheritance
 
-`Codable`, `Error`
+`Codable`, `Error`, `Hashable`
 
 ## Properties
 

@@ -4,6 +4,7 @@
   - [FollowResponse](./FollowResponse)
   - [Meta](./Meta)
   - [OAuthToken](./OAuthToken)
+  - [TagEntity](./TagEntity)
   - [Tweet](./Tweet)
   - [Tweet.AnnotationEntity](./Tweet.AnnotationEntity)
   - [Tweet.Attachments](./Tweet.Attachments)
@@ -21,6 +22,7 @@
   - [Tweet.TagEntity](./Tweet.TagEntity)
   - [Tweet.URLEntity](./Tweet.URLEntity)
   - [Tweet.WithheldInformation](./Tweet.WithheldInformation)
+  - [Twift](./Twift)
   - [Twift.APIRoute](./Twift.APIRoute)
   - [TwiftError](./TwiftError)
   - [TwitterAPIData](./TwitterAPIData)
@@ -28,14 +30,12 @@
   - [TwitterAPIDataIncludesAndMeta](./TwitterAPIDataIncludesAndMeta)
   - [TwitterAPIError](./TwitterAPIError)
   - [User](./User)
-  - [User.CashtagEntityDetails](./User.CashtagEntityDetails)
   - [User.DescriptionEntity](./User.DescriptionEntity)
   - [User.Entities](./User.Entities)
   - [User.Expansions](./User.Expansions)
   - [User.Fields](./User.Fields)
-  - [User.HashtagEntityDetails](./User.HashtagEntityDetails)
   - [User.Includes](./User.Includes)
-  - [User.MentionEntityDetails](./User.MentionEntityDetails)
+  - [User.MentionEntity](./User.MentionEntity)
   - [User.URLEntity](./User.URLEntity)
   - [User.URLEntityDetails](./User.URLEntityDetails)
   - [User.UserProfileMetrics](./User.UserProfileMetrics)
@@ -48,14 +48,6 @@
 <summary>Global Typealiases</summary>
 
   - [RequestAuthenticationCompletion](./RequestAuthenticationCompletion)
-
-</details>
-
-<details>
-<summary>Global Variables</summary>
-
-  - [bearerToken](./bearerToken)
-  - [userCredentials](./userCredentials)
 
 </details>
 
@@ -73,12 +65,5 @@
   - [getUsersBy(usernames:userFields:tweetFields:)](./getUsersBy\(usernames_userFields_tweetFields_\))
   - [requestUserCredentials(presentationContextProvider:callbackURL:with:)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\))
   - [unfollowUser(sourceUserId:targetUserId:)](./unfollowUser\(sourceUserId_targetUserId_\))
-
-</details>
-
-<details>
-<summary>Extensions</summary>
-
-  - [Twift](./Twift)
 
 </details>

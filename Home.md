@@ -1,5 +1,6 @@
 # Types
 
+  - [Twift](./Twift)
   - [Twift.APIRoute](./Twift_APIRoute)
   - [TwiftError](./TwiftError)
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience)
@@ -29,15 +30,14 @@
   - [Tweet.PublicMetrics](./Tweet_PublicMetrics)
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
   - [OAuthToken](./OAuthToken)
+  - [TagEntity](./TagEntity)
   - [User](./User)
   - [User.Includes](./User_Includes)
   - [User.UserProfileMetrics](./User_UserProfileMetrics)
   - [User.Withheld](./User_Withheld)
   - [User.Entities](./User_Entities)
   - [User.DescriptionEntity](./User_DescriptionEntity)
-  - [User.HashtagEntityDetails](./User_HashtagEntityDetails)
-  - [User.MentionEntityDetails](./User_MentionEntityDetails)
-  - [User.CashtagEntityDetails](./User_CashtagEntityDetails)
+  - [User.MentionEntity](./User_MentionEntity)
   - [User.URLEntity](./User_URLEntity)
   - [User.URLEntityDetails](./User_URLEntityDetails)
 
@@ -47,6 +47,8 @@
 
 # Global Functions
 
+  - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
+    Request user credentials by presenting Twitter's web-based authentication flow
   - [getUser(\_:​userFields:​tweetFields:​)](./getUser\(__userFields_tweetFields_\)):
     Returns a variety of information about a single user specified by the requested ID.
   - [getUserBy(username:​userFields:​tweetFields:​)](./getUserBy\(username_userFields_tweetFields_\)):
@@ -65,14 +67,3 @@
     Allows a user ID to follow another user.
   - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
   - [getBlockedUsers(for:​userFields:​tweetFields:​)](./getBlockedUsers\(for_userFields_tweetFields_\))
-  - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
-    Request user credentials by presenting Twitter's web-based authentication flow
-
-# Global Variables
-
-  - [userCredentials](./userCredentials)
-  - [bearerToken](./bearerToken)
-
-# Extensions
-
-  - [Twift](./Twift)

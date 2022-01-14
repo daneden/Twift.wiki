@@ -19,17 +19,17 @@ public let urls: [URLEntityDetails]?
 ### `hashtags`
 
 ``` swift
-public let hashtags: [HashtagEntityDetails]?
+public let hashtags: [TagEntity]?
 ```
 
 ### `mentions`
 
 ``` swift
-public let mentions: [MentionEntityDetails]?
+public let mentions: [MentionEntity]?
 ```
 
 ### `cashtags`
 
 ``` swift
-public let cashtags: [CashtagEntityDetails]?
+public let cashtags: [TagEntity]?
 ```

@@ -13,11 +13,11 @@ public struct Entities: Codable
 ### `url`
 
 ``` swift
-public let url: [URLEntity]?
+public let url: URLEntity?
 ```
 
 ### `description`
 
 ``` swift
-public let description: [DescriptionEntity]?
+public let description: DescriptionEntity?
 ```

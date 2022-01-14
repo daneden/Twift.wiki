@@ -25,13 +25,13 @@ public let end: Int
 ### `url`
 
 ``` swift
-public let url: String
+public let url: URL
 ```
 
 ### `expandedUrl`
 
 ``` swift
-public let expandedUrl: URL?
+public let expandedUrl: URL
 ```
 
 ### `displayUrl`
