@@ -10,13 +10,13 @@ public enum ReplyAudience: String, Codable
 
 ## Enumeration Cases
 
-### `everyone`
+### `followers`
 
 ``` swift
 case everyone, followers, mentionedUsers = "mentioned_users"
 ```
 
-### `followers`
+### `everyone`
 
 ``` swift
 case everyone, followers, mentionedUsers = "mentioned_users"

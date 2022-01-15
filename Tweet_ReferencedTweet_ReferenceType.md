@@ -10,13 +10,13 @@ public enum ReferenceType: String, Codable
 
 ## Enumeration Cases
 
-### `quoted`
+### `repliedTo`
 
 ``` swift
 case quoted, repliedTo = "replied_to"
 ```
 
-### `repliedTo`
+### `quoted`
 
 ``` swift
 case quoted, repliedTo = "replied_to"
