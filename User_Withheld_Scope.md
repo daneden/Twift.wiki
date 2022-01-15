@@ -10,13 +10,13 @@ public enum Scope: String, Codable
 
 ## Enumeration Cases
 
-### `user`
+### `tweet`
 
 ``` swift
 case tweet, user
 ```
 
-### `tweet`
+### `user`
 
 ``` swift
 case tweet, user

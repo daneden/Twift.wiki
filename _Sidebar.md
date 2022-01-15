@@ -4,6 +4,7 @@
   - [BlockResponse](./BlockResponse)
   - [FollowResponse](./FollowResponse)
   - [Meta](./Meta)
+  - [MuteResponse](./MuteResponse)
   - [OAuthCredentials](./OAuthCredentials)
   - [TagEntity](./TagEntity)
   - [Tweet](./Tweet)
@@ -60,12 +61,15 @@
   - [getFollowers(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowers\(__userFields_tweetFields_paginationToken_maxResults_\))
   - [getFollowing(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowing\(__userFields_tweetFields_paginationToken_maxResults_\))
   - [getMe(userFields:tweetFields:)](./getMe\(userFields_tweetFields_\))
+  - [getMutedUsers(for:userFields:tweetFields:paginationToken:maxResults:)](./getMutedUsers\(for_userFields_tweetFields_paginationToken_maxResults_\))
   - [getUser(\_:userFields:tweetFields:)](./getUser\(__userFields_tweetFields_\))
   - [getUserBy(username:userFields:tweetFields:)](./getUserBy\(username_userFields_tweetFields_\))
   - [getUsers(\_:userFields:tweetFields:)](./getUsers\(__userFields_tweetFields_\))
   - [getUsersBy(usernames:userFields:tweetFields:)](./getUsersBy\(usernames_userFields_tweetFields_\))
+  - [muteUser(sourceUserId:targetUserId:)](./muteUser\(sourceUserId_targetUserId_\))
   - [requestUserCredentials(presentationContextProvider:callbackURL:with:)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\))
   - [unblockUser(sourceUserId:targetUserId:)](./unblockUser\(sourceUserId_targetUserId_\))
   - [unfollowUser(sourceUserId:targetUserId:)](./unfollowUser\(sourceUserId_targetUserId_\))
+  - [unmuteUser(sourceUserId:targetUserId:)](./unmuteUser\(sourceUserId_targetUserId_\))
 
 </details>
