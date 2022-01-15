@@ -3,7 +3,7 @@
 
   - [FollowResponse](./FollowResponse)
   - [Meta](./Meta)
-  - [OAuthToken](./OAuthToken)
+  - [OAuthCredentials](./OAuthCredentials)
   - [TagEntity](./TagEntity)
   - [Tweet](./Tweet)
   - [Tweet.AnnotationEntity](./Tweet.AnnotationEntity)
@@ -55,7 +55,7 @@
 <summary>Global Functions</summary>
 
   - [followUser(sourceUserId:targetUserId:)](./followUser\(sourceUserId_targetUserId_\))
-  - [getBlockedUsers(for:userFields:tweetFields:)](./getBlockedUsers\(for_userFields_tweetFields_\))
+  - [getBlockedUsers(for:userFields:tweetFields:paginationToken:maxResults:)](./getBlockedUsers\(for_userFields_tweetFields_paginationToken_maxResults_\))
   - [getFollowers(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowers\(__userFields_tweetFields_paginationToken_maxResults_\))
   - [getFollowing(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowing\(__userFields_tweetFields_paginationToken_maxResults_\))
   - [getMe(userFields:tweetFields:)](./getMe\(userFields_tweetFields_\))

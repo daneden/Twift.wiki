@@ -29,7 +29,7 @@
   - [Tweet.PromotedMetrics](./Tweet_PromotedMetrics)
   - [Tweet.PublicMetrics](./Tweet_PublicMetrics)
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
-  - [OAuthToken](./OAuthToken)
+  - [OAuthCredentials](./OAuthCredentials)
   - [TagEntity](./TagEntity)
   - [User](./User)
   - [User.Includes](./User_Includes)
@@ -66,4 +66,4 @@
   - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to follow another user.
   - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
-  - [getBlockedUsers(for:​userFields:​tweetFields:​)](./getBlockedUsers\(for_userFields_tweetFields_\))
+  - [getBlockedUsers(for:​userFields:​tweetFields:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_userFields_tweetFields_paginationToken_maxResults_\))

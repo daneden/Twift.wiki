@@ -14,7 +14,7 @@ public class Twift: NSObject, ObservableObject
 ### `init(clientCredentials:userCredentials:)`
 
 ``` swift
-public init(clientCredentials: OAuthToken, userCredentials: OAuthToken? = nil) 
+public init(clientCredentials: OAuthCredentials, userCredentials: OAuthCredentials? = nil) 
 ```
 
 ### `init(bearerToken:)`
@@ -28,7 +28,7 @@ public init(bearerToken: String)
 ### `userCredentials`
 
 ``` swift
-@Published public var userCredentials: OAuthToken?
+@Published public var userCredentials: OAuthCredentials?
 ```
 
 ### `bearerToken`

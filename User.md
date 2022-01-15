@@ -87,7 +87,7 @@ public let pinnedTweetId: Tweet.ID?
 The URL specified in the user's profile, if present.
 
 ``` swift
-public let url: URL?
+public let url: String?
 ```
 
 ### `description`
