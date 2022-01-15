@@ -16,13 +16,13 @@ public enum ReplyAudience: String, Codable
 case everyone, followers, mentionedUsers = "mentioned_users"
 ```
 
-### `followers`
+### `mentionedUsers`
 
 ``` swift
 case everyone, followers, mentionedUsers = "mentioned_users"
 ```
 
-### `mentionedUsers`
+### `followers`
 
 ``` swift
 case everyone, followers, mentionedUsers = "mentioned_users"

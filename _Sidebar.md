@@ -66,6 +66,7 @@
   - [getUsers(\_:userFields:tweetFields:)](./getUsers\(__userFields_tweetFields_\))
   - [getUsersBy(usernames:userFields:tweetFields:)](./getUsersBy\(usernames_userFields_tweetFields_\))
   - [requestUserCredentials(presentationContextProvider:callbackURL:with:)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\))
+  - [unblockUser(sourceUserId:targetUserId:)](./unblockUser\(sourceUserId_targetUserId_\))
   - [unfollowUser(sourceUserId:targetUserId:)](./unfollowUser\(sourceUserId_targetUserId_\))
 
 </details>

@@ -75,3 +75,5 @@
     Returns a list of users who are blocked by the specified user ID.
   - [blockUser(sourceUserId:​targetUserId:​)](./blockUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
+  - [unblockUser(sourceUserId:​targetUserId:​)](./unblockUser\(sourceUserId_targetUserId_\)):
+    Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.

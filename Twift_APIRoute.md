@@ -65,3 +65,9 @@ case deleteFollow(sourceUserId: User.ID, targetUserId: User.ID)
 ``` swift
 case blocking(_ userId: User.ID)
 ```
+
+### `deleteBlock`
+
+``` swift
+case deleteBlock(sourceUserId: User.ID, targetUserId: User.ID)
+```
