@@ -1,5 +1,7 @@
 # Tweet.Expansions
 
+Available fields that can be expanded on Tweet objects
+
 ``` swift
 public enum Expansions: String, Codable 
 ```

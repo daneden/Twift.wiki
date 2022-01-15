@@ -1,12 +1,14 @@
 # Tweet.Fields
 
+Optional fields that can be requested for Tweet objects
+
 ``` swift
-public enum Fields: String, Codable 
+public enum Fields: String, Codable, CaseIterable 
 ```
 
 ## Inheritance
 
-`Codable`, `String`
+`CaseIterable`, `Codable`, `String`
 
 ## Enumeration Cases
 
@@ -128,4 +130,14 @@ case text
 
 ``` swift
 case withheld
+```
+
+## Properties
+
+### `typicalCases`
+
+All fields except for those that the Twitter API doesn't return after 90 days
+
+``` swift
+public static var typicalCases: [Fields] 
 ```

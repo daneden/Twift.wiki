@@ -12,11 +12,15 @@ public struct ReferencedTweet: Codable
 
 ### `id`
 
+The ID for this referenced Tweet
+
 ``` swift
 public let id: String
 ```
 
 ### `type`
+
+The type of reference for this referenced Tweet
 
 ``` swift
 public let type: ReferenceType

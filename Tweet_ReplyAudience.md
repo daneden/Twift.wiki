@@ -1,5 +1,7 @@
 # Tweet.ReplyAudience
 
+The audience that can reply to an associated Tweet
+
 ``` swift
 public enum ReplyAudience: String, Codable 
 ```
@@ -10,20 +12,26 @@ public enum ReplyAudience: String, Codable
 
 ## Enumeration Cases
 
-### `mentionedUsers`
+### `everyone`
+
+Everyone on Twitter can reply to the associated Tweet
 
 ``` swift
-case everyone, followers, mentionedUsers = "mentioned_users"
+case everyone
 ```
 
 ### `followers`
 
+Only users who follow the Tweet author can reply
+
 ``` swift
-case everyone, followers, mentionedUsers = "mentioned_users"
+case followers
 ```
 
-### `everyone`
+### `mentionedUsers`
+
+Only users mentioned in the Tweet can reply
 
 ``` swift
-case everyone, followers, mentionedUsers = "mentioned_users"
+case mentionedUsers = "mentioned_users"
 ```

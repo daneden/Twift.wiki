@@ -3,11 +3,16 @@
   - [Twift](./Twift)
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
-  - [Tweet.ReplyAudience](./Tweet_ReplyAudience)
-  - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType)
-  - [Tweet.Fields](./Tweet_Fields)
-  - [Tweet.Expansions](./Tweet_Expansions)
-  - [User.Withheld.Scope](./User_Withheld_Scope)
+  - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
+    The audience that can reply to an associated Tweet
+  - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType):
+    The type of reference for referenced Tweets
+  - [Tweet.Fields](./Tweet_Fields):
+    Optional fields that can be requested for Tweet objects
+  - [Tweet.Expansions](./Tweet_Expansions):
+    Available fields that can be expanded on Tweet objects
+  - [WithheldInformation.Scope](./WithheldInformation_Scope):
+    Scopes for withheld information
   - [User.Fields](./User_Fields)
   - [User.Expansions](./User_Expansions)
   - [TwitterAPIData](./TwitterAPIData):
@@ -22,32 +27,40 @@
     A response object containing information relating to a block status.
   - [TwitterAPIError](./TwitterAPIError):
     An error returned from the Twitter API
+  - [TwitterAPIManyErrors](./TwitterAPIManyErrors):
+    An array of errors returned from the Twitter API
   - [FollowResponse](./FollowResponse):
     A response object containing information relating to a follow status.
   - [MuteResponse](./MuteResponse):
     A response object containing information relating to a mute status.
   - [Tweet](./Tweet)
-  - [Tweet.WithheldInformation](./Tweet_WithheldInformation)
   - [Tweet.Attachments](./Tweet_Attachments)
   - [Tweet.Entities](./Tweet_Entities)
   - [Tweet.AnnotationEntity](./Tweet_AnnotationEntity)
-  - [Tweet.TagEntity](./Tweet_TagEntity)
   - [Tweet.URLEntity](./Tweet_URLEntity)
-  - [Tweet.Geo](./Tweet_Geo)
-  - [Tweet.NonPublicMetrics](./Tweet_NonPublicMetrics)
-  - [Tweet.OrganicMetrics](./Tweet_OrganicMetrics)
-  - [Tweet.PromotedMetrics](./Tweet_PromotedMetrics)
-  - [Tweet.PublicMetrics](./Tweet_PublicMetrics)
+  - [Tweet.Geo](./Tweet_Geo):
+    An object containing details for a location
+  - [Tweet.NonPublicMetrics](./Tweet_NonPublicMetrics):
+    Tweet engagement metrics only visible to the Tweet author/promoter
+  - [Tweet.OrganicMetrics](./Tweet_OrganicMetrics):
+    Tweet engagement metrics only visible to the Tweet author/promoter
+  - [Tweet.PromotedMetrics](./Tweet_PromotedMetrics):
+    Tweet engagement metrics only visible to the Tweet author/promoter
+  - [Tweet.PublicMetrics](./Tweet_PublicMetrics):
+    Tweet engagement metrics that are visible to everyone on Twitter
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
+  - [Tweet.Includes](./Tweet_Includes)
   - [OAuthCredentials](./OAuthCredentials)
   - [TagEntity](./TagEntity)
+  - [MentionEntity](./MentionEntity)
+  - [WithheldInformation](./WithheldInformation):
+    Information about reasons why and/or countries where the associated content is withheld
+    More information: https://help.twitter.com/en/rules-and-policies/tweet-withheld-by-country
   - [User](./User)
   - [User.Includes](./User_Includes)
   - [User.UserProfileMetrics](./User_UserProfileMetrics)
-  - [User.Withheld](./User_Withheld)
   - [User.Entities](./User_Entities)
   - [User.DescriptionEntity](./User_DescriptionEntity)
-  - [User.MentionEntity](./User_MentionEntity)
   - [User.URLEntity](./User_URLEntity)
   - [User.URLEntityDetails](./User_URLEntityDetails)
 
@@ -78,6 +91,8 @@
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
   - [unmuteUser(sourceUserId:​targetUserId:​)](./unmuteUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
+  - [getTweet(\_:​tweetFields:​userFields:​)](./getTweet\(__tweetFields_userFields_\))
+  - [getTweets(\_:​tweetFields:​userFields:​)](./getTweets\(__tweetFields_userFields_\))
   - [getUser(\_:​userFields:​tweetFields:​)](./getUser\(__userFields_tweetFields_\)):
     Returns a variety of information about a single user specified by the requested ID.
   - [getUserBy(username:​userFields:​tweetFields:​)](./getUserBy\(username_userFields_tweetFields_\)):

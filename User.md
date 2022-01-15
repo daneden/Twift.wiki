@@ -63,7 +63,7 @@ public let protected: Bool?
 Contains withholding details for withheld content, if applicable.
 
 ``` swift
-public let withheld: Withheld?
+public let withheld: WithheldInformation?
 ```
 
 ### `location`

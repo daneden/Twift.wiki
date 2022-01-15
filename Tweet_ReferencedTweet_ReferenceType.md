@@ -1,5 +1,7 @@
 # Tweet.ReferencedTweet.ReferenceType
 
+The type of reference for referenced Tweets
+
 ``` swift
 public enum ReferenceType: String, Codable 
 ```
@@ -10,14 +12,18 @@ public enum ReferenceType: String, Codable
 
 ## Enumeration Cases
 
-### `repliedTo`
-
-``` swift
-case quoted, repliedTo = "replied_to"
-```
-
 ### `quoted`
 
+The referenced Tweet was quoted in the author's Tweet
+
 ``` swift
-case quoted, repliedTo = "replied_to"
+case quoted
+```
+
+### `repliedTo`
+
+The author's Tweet was a reply to the referenced Tweet
+
+``` swift
+case repliedTo = "replied_to"
 ```
