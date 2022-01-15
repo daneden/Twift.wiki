@@ -10,82 +10,6 @@ public enum Fields: String, Codable, MappedKeyPath
 
 ## Enumeration Cases
 
-### `pinned_tweet_id`
-
-``` swift
-case created_at,
-         description,
-         entities,
-         id,
-         location,
-         name,
-         pinned_tweet_id,
-         profile_image_url,
-         protected,
-         public_metrics,
-         url,
-         username,
-         verified,
-         withheld
-```
-
-### `description`
-
-``` swift
-case created_at,
-         description,
-         entities,
-         id,
-         location,
-         name,
-         pinned_tweet_id,
-         profile_image_url,
-         protected,
-         public_metrics,
-         url,
-         username,
-         verified,
-         withheld
-```
-
-### `id`
-
-``` swift
-case created_at,
-         description,
-         entities,
-         id,
-         location,
-         name,
-         pinned_tweet_id,
-         profile_image_url,
-         protected,
-         public_metrics,
-         url,
-         username,
-         verified,
-         withheld
-```
-
-### `created_at`
-
-``` swift
-case created_at,
-         description,
-         entities,
-         id,
-         location,
-         name,
-         pinned_tweet_id,
-         profile_image_url,
-         protected,
-         public_metrics,
-         url,
-         username,
-         verified,
-         withheld
-```
-
 ### `username`
 
 ``` swift
@@ -105,7 +29,7 @@ case created_at,
          withheld
 ```
 
-### `location`
+### `name`
 
 ``` swift
 case created_at,
@@ -124,26 +48,7 @@ case created_at,
          withheld
 ```
 
-### `entities`
-
-``` swift
-case created_at,
-         description,
-         entities,
-         id,
-         location,
-         name,
-         pinned_tweet_id,
-         profile_image_url,
-         protected,
-         public_metrics,
-         url,
-         username,
-         verified,
-         withheld
-```
-
-### `public_metrics`
+### `id`
 
 ``` swift
 case created_at,
@@ -200,26 +105,7 @@ case created_at,
          withheld
 ```
 
-### `profile_image_url`
-
-``` swift
-case created_at,
-         description,
-         entities,
-         id,
-         location,
-         name,
-         pinned_tweet_id,
-         profile_image_url,
-         protected,
-         public_metrics,
-         url,
-         username,
-         verified,
-         withheld
-```
-
-### `withheld`
+### `description`
 
 ``` swift
 case created_at,
@@ -257,7 +143,121 @@ case created_at,
          withheld
 ```
 
-### `name`
+### `public_metrics`
+
+``` swift
+case created_at,
+         description,
+         entities,
+         id,
+         location,
+         name,
+         pinned_tweet_id,
+         profile_image_url,
+         protected,
+         public_metrics,
+         url,
+         username,
+         verified,
+         withheld
+```
+
+### `created_at`
+
+``` swift
+case created_at,
+         description,
+         entities,
+         id,
+         location,
+         name,
+         pinned_tweet_id,
+         profile_image_url,
+         protected,
+         public_metrics,
+         url,
+         username,
+         verified,
+         withheld
+```
+
+### `withheld`
+
+``` swift
+case created_at,
+         description,
+         entities,
+         id,
+         location,
+         name,
+         pinned_tweet_id,
+         profile_image_url,
+         protected,
+         public_metrics,
+         url,
+         username,
+         verified,
+         withheld
+```
+
+### `entities`
+
+``` swift
+case created_at,
+         description,
+         entities,
+         id,
+         location,
+         name,
+         pinned_tweet_id,
+         profile_image_url,
+         protected,
+         public_metrics,
+         url,
+         username,
+         verified,
+         withheld
+```
+
+### `location`
+
+``` swift
+case created_at,
+         description,
+         entities,
+         id,
+         location,
+         name,
+         pinned_tweet_id,
+         profile_image_url,
+         protected,
+         public_metrics,
+         url,
+         username,
+         verified,
+         withheld
+```
+
+### `pinned_tweet_id`
+
+``` swift
+case created_at,
+         description,
+         entities,
+         id,
+         location,
+         name,
+         pinned_tweet_id,
+         profile_image_url,
+         protected,
+         public_metrics,
+         url,
+         username,
+         verified,
+         withheld
+```
+
+### `profile_image_url`
 
 ``` swift
 case created_at,
