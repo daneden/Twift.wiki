@@ -1,16 +1,20 @@
 # TwitterAPIError
 
+An error returned from the Twitter API
+
 ``` swift
-public struct TwitterAPIError: Codable, Error, Hashable 
+public struct TwitterAPIError: Codable, LocalizedError, Hashable 
 ```
 
 ## Inheritance
 
-`Codable`, `Error`, `Hashable`
+`Codable`, `Hashable`, `LocalizedError`
 
 ## Properties
 
 ### `title`
+
+The summary of the encountered error
 
 ``` swift
 public let title: String
@@ -18,23 +22,23 @@ public let title: String
 
 ### `detail`
 
+The details for the encountered error
+
 ``` swift
 public let detail: String
 ```
 
 ### `type`
 
+A URL for developers to learn more about the kind of encountered error
+
 ``` swift
 public let type: URL
 ```
 
-### `includes`
-
-``` swift
-public let includes: String?
-```
-
 ### `resourceId`
+
+The unique ID for the resource (if any) where the error originated
 
 ``` swift
 public let resourceId: String?
@@ -42,12 +46,16 @@ public let resourceId: String?
 
 ### `resourceType`
 
+The resource type for the resource (if any) where the error originated
+
 ``` swift
 public let resourceType: String?
 ```
 
-### `errorDescription`
+### `localizedDescription`
+
+The human-readable description for the error
 
 ``` swift
-public var errorDescription: String 
+public var localizedDescription: String 
 ```

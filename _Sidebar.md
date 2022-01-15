@@ -1,6 +1,7 @@
 <details>
 <summary>Types</summary>
 
+  - [BlockResponse](./BlockResponse)
   - [FollowResponse](./FollowResponse)
   - [Meta](./Meta)
   - [OAuthCredentials](./OAuthCredentials)
@@ -54,6 +55,7 @@
 <details>
 <summary>Global Functions</summary>
 
+  - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))
   - [followUser(sourceUserId:targetUserId:)](./followUser\(sourceUserId_targetUserId_\))
   - [getBlockedUsers(for:userFields:tweetFields:paginationToken:maxResults:)](./getBlockedUsers\(for_userFields_tweetFields_paginationToken_maxResults_\))
   - [getFollowers(\_:userFields:tweetFields:paginationToken:maxResults:)](./getFollowers\(__userFields_tweetFields_paginationToken_maxResults_\))

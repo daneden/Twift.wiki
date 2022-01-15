@@ -1,5 +1,7 @@
 # FollowResponse
 
+A response object containing information relating to a follow status.
+
 ``` swift
 public struct FollowResponse: Codable 
 ```

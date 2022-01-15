@@ -2,7 +2,8 @@
 
   - [Twift](./Twift)
   - [Twift.APIRoute](./Twift_APIRoute)
-  - [TwiftError](./TwiftError)
+  - [TwiftError](./TwiftError):
+    The error types relating to Twift instances and methods.
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience)
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType)
   - [Tweet.Fields](./Tweet_Fields)
@@ -14,8 +15,12 @@
   - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes)
   - [TwitterAPIDataIncludesAndMeta](./TwitterAPIDataIncludesAndMeta)
   - [Meta](./Meta)
-  - [TwitterAPIError](./TwitterAPIError)
-  - [FollowResponse](./FollowResponse)
+  - [BlockResponse](./BlockResponse):
+    A response object containing information relating to a block status.
+  - [TwitterAPIError](./TwitterAPIError):
+    An error returned from the Twitter API
+  - [FollowResponse](./FollowResponse):
+    A response object containing information relating to a follow status.
   - [Tweet](./Tweet)
   - [Tweet.WithheldInformation](./Tweet_WithheldInformation)
   - [Tweet.Attachments](./Tweet_Attachments)
@@ -66,4 +71,7 @@
   - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to follow another user.
   - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
-  - [getBlockedUsers(for:​userFields:​tweetFields:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_userFields_tweetFields_paginationToken_maxResults_\))
+  - [getBlockedUsers(for:​userFields:​tweetFields:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_userFields_tweetFields_paginationToken_maxResults_\)):
+    Returns a list of users who are blocked by the specified user ID.
+  - [blockUser(sourceUserId:​targetUserId:​)](./blockUser\(sourceUserId_targetUserId_\)):
+    Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
