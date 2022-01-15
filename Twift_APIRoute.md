@@ -6,13 +6,13 @@ public enum APIRoute
 
 ## Enumeration Cases
 
-### `me`
+### `tweets`
 
 ``` swift
 case tweets, me
 ```
 
-### `tweets`
+### `me`
 
 ``` swift
 case tweets, me
