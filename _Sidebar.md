@@ -24,7 +24,6 @@
   - [Tweet.URLEntity](./Tweet.URLEntity)
   - [Tweet.WithheldInformation](./Tweet.WithheldInformation)
   - [Twift](./Twift)
-  - [Twift.APIRoute](./Twift.APIRoute)
   - [TwiftError](./TwiftError)
   - [TwitterAPIData](./TwitterAPIData)
   - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes)

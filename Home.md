@@ -1,7 +1,6 @@
 # Types
 
   - [Twift](./Twift)
-  - [Twift.APIRoute](./Twift_APIRoute)
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience)
@@ -11,10 +10,14 @@
   - [User.Withheld.Scope](./User_Withheld_Scope)
   - [User.Fields](./User_Fields)
   - [User.Expansions](./User_Expansions)
-  - [TwitterAPIData](./TwitterAPIData)
-  - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes)
-  - [TwitterAPIDataIncludesAndMeta](./TwitterAPIDataIncludesAndMeta)
-  - [Meta](./Meta)
+  - [TwitterAPIData](./TwitterAPIData):
+    The response object from the Twitter API containing the requested object(s) in the `data` property
+  - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes):
+    A response object from the Twitter API containing the requested object(s) in the `data` property, and expansions in the `includes` property
+  - [TwitterAPIDataIncludesAndMeta](./TwitterAPIDataIncludesAndMeta):
+    A response object from the Twitter API containing the requested object(s) in the `data` property,  expansions in the `includes` property, and additional information (such as pagination tokens) in the `meta` property
+  - [Meta](./Meta):
+    An object containing pagination information for paginated requests
   - [BlockResponse](./BlockResponse):
     A response object containing information relating to a block status.
   - [TwitterAPIError](./TwitterAPIError):
