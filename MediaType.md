@@ -10,13 +10,13 @@ public enum MediaType: String, Codable, RawRepresentable
 
 ## Enumeration Cases
 
-### `video`
+### `animatedGif`
 
 ``` swift
 case animatedGif, video, photo
 ```
 
-### `animatedGif`
+### `video`
 
 ``` swift
 case animatedGif, video, photo
