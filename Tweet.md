@@ -6,7 +6,7 @@ public struct Tweet: Codable, Identifiable
 
 ## Inheritance
 
-`Codable`, [`Expandable`](./Expandable), `Identifiable`
+`Codable`, [`Expandable`](./Expandable), `Identifiable`, [`PrivateFields`](./PrivateFields)
 
 ## Nested Type Aliases
 
@@ -168,4 +168,20 @@ When present, contains withholding details for withheld content.
 
 ``` swift
 public let withheld: WithheldInformation?
+```
+
+### `publicFields`
+
+Publicly-available fields
+
+``` swift
+public static var publicFields: [Fields] 
+```
+
+### `privateFields`
+
+Fields that are only visible to the Tweet author or promoter
+
+``` swift
+public static var privateFields: [Fields] 
 ```

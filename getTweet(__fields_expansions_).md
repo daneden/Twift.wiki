@@ -2,7 +2,7 @@
 
 ``` swift
 public func getTweet(_ tweetId: Tweet.ID,
-                       fields: Fields? = nil,
+                       fields: RequestFields? = nil,
                        expansions: [Tweet.Expansions] = []
   )
 ```

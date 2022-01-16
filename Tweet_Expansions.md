@@ -3,12 +3,12 @@
 Available fields that can be expanded on Tweet objects
 
 ``` swift
-public enum Expansions: String, CaseIterable, MappedKeyPath 
+public enum Expansions: String, CaseIterable 
 ```
 
 ## Inheritance
 
-`CaseIterable`, [`MappedKeyPath`](./MappedKeyPath), `String`
+`CaseIterable`, `String`
 
 ## Enumeration Cases
 

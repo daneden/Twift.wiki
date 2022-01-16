@@ -4,7 +4,7 @@ Returns a variety of information about a single user specified by the requested 
 
 ``` swift
 public func getUserBy(username: String,
-                        fields: Fields? = nil,
+                        fields: RequestFields? = nil,
                         expansions: [User.Expansions] = []
   )
 ```

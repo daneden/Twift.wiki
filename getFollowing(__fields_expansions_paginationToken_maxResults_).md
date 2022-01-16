@@ -4,7 +4,7 @@ Returns a list of users the specified user ID is following.
 
 ``` swift
 public func getFollowing(_ userId: User.ID,
-                           fields: Fields? = nil,
+                           fields: RequestFields? = nil,
                            expansions: [User.Expansions] = [],
                            paginationToken: String? = nil,
                            maxResults: Int = 100

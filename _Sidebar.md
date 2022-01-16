@@ -38,7 +38,7 @@
   - [Tweet.ReplyAudience](./Tweet.ReplyAudience)
   - [Tweet.URLEntity](./Tweet.URLEntity)
   - [Twift](./Twift)
-  - [Twift.Fields](./Twift.Fields)
+  - [Twift.RequestFields](./Twift.RequestFields)
   - [TwiftError](./TwiftError)
   - [TwitterAPIData](./TwitterAPIData)
   - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes)

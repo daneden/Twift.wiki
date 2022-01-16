@@ -4,7 +4,7 @@ Returns a variety of information about a single user specified by the requested 
 
 ``` swift
 public func getUser(_ userId: User.ID,
-                      fields: Fields? = nil,
+                      fields: RequestFields? = nil,
                       expansions: [User.Expansions] = [.pinned_tweet_id],
                       tweetFields: [Tweet.Fields] = []
   )

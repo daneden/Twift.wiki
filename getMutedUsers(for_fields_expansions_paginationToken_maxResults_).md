@@ -4,7 +4,7 @@ Returns a list of users who are muted by the specified user ID.
 
 ``` swift
 public func getMutedUsers(for userId: User.ID,
-                            fields: Fields?,
+                            fields: RequestFields?,
                             expansions: [User.Expansions] = [],
                             paginationToken: String? = nil,
                             maxResults: Int = 100

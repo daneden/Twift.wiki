@@ -6,7 +6,7 @@ public struct Poll: Codable, Identifiable
 
 ## Inheritance
 
-`Codable`, `Identifiable`
+`Codable`, [`Fielded`](./Fielded), `Identifiable`
 
 ## Nested Type Aliases
 

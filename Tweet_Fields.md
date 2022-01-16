@@ -131,13 +131,3 @@ case text
 ``` swift
 case withheld
 ```
-
-## Properties
-
-### `typicalCases`
-
-All fields except for those that the Twitter API doesn't return after 90 days
-
-``` swift
-public static var typicalCases: [Fields] 
-```

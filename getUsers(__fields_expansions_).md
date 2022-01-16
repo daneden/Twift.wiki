@@ -4,7 +4,7 @@ Returns a variety of information about one or more users specified by the reques
 
 ``` swift
 public func getUsers(_ userIds: [User.ID],
-                       fields: Fields?,
+                       fields: RequestFields?,
                        expansions: [User.Expansions] = []
   )
 ```

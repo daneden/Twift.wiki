@@ -28,7 +28,7 @@
     A response object from the Twitter API containing the requested object(s) in the `data` property,  expansions in the `includes` property, and additional information (such as pagination tokens) in the `meta` property
   - [Meta](./Meta):
     An object containing pagination information for paginated requests
-  - [Twift.Fields](./Twift_Fields)
+  - [Twift.RequestFields](./Twift_RequestFields)
   - [BlockResponse](./BlockResponse):
     A response object containing information relating to a block status.
   - [TwitterAPIError](./TwitterAPIError):
