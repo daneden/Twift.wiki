@@ -54,12 +54,6 @@ case entities
 case geo
 ```
 
-### `id`
-
-``` swift
-case id
-```
-
 ### `in_reply_to_user_id`
 
 ``` swift
@@ -118,12 +112,6 @@ case reply_settings
 
 ``` swift
 case source
-```
-
-### `text`
-
-``` swift
-case text
 ```
 
 ### `withheld`

@@ -14,7 +14,7 @@ public struct BlockResponse: Codable
 
 ### `blocking`
 
-Indicates whether the id is blocking the specified user as a result of this request.
+Indicates whether the source id is blocking the target id as a result of this request.
 
 ``` swift
 public let blocking: Bool

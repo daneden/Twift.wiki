@@ -72,7 +72,7 @@
   - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))
   - [followUser(sourceUserId:targetUserId:)](./followUser\(sourceUserId_targetUserId_\))
   - [getBlockedUsers(for:fields:expansions:paginationToken:maxResults:)](./getBlockedUsers\(for_fields_expansions_paginationToken_maxResults_\))
-  - [getFollowers(\_:fields:paginationToken:maxResults:)](./getFollowers\(__fields_paginationToken_maxResults_\))
+  - [getFollowers(\_:fields:expansions:paginationToken:maxResults:)](./getFollowers\(__fields_expansions_paginationToken_maxResults_\))
   - [getFollowing(\_:fields:expansions:paginationToken:maxResults:)](./getFollowing\(__fields_expansions_paginationToken_maxResults_\))
   - [getMe(fields:expansions:)](./getMe\(fields_expansions_\))
   - [getMutedUsers(for:fields:expansions:paginationToken:maxResults:)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\))

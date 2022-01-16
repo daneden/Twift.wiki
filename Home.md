@@ -18,8 +18,10 @@
     Available fields that can be expanded on Tweet objects
   - [WithheldInformation.Scope](./WithheldInformation_Scope):
     Scopes for withheld information
-  - [User.Fields](./User_Fields)
-  - [User.Expansions](./User_Expansions)
+  - [User.Fields](./User_Fields):
+    Available additional fields for the `User` type
+  - [User.Expansions](./User_Expansions):
+    Available object expansions for the `User` type
   - [TwitterAPIData](./TwitterAPIData):
     The response object from the Twitter API containing the requested object(s) in the `data` property
   - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes):
@@ -28,7 +30,8 @@
     A response object from the Twitter API containing the requested object(s) in the `data` property,  expansions in the `includes` property, and additional information (such as pagination tokens) in the `meta` property
   - [Meta](./Meta):
     An object containing pagination information for paginated requests
-  - [Twift.RequestFields](./Twift_RequestFields)
+  - [Twift.RequestFields](./Twift_RequestFields):
+    A set of fields to request values for on Twitter API objects
   - [BlockResponse](./BlockResponse):
     A response object containing information relating to a block status.
   - [TwitterAPIError](./TwitterAPIError):
@@ -94,7 +97,7 @@
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
   - [getFollowing(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getFollowing\(__fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users the specified user ID is following.
-  - [getFollowers(\_:​fields:​paginationToken:​maxResults:​)](./getFollowers\(__fields_paginationToken_maxResults_\)):
+  - [getFollowers(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getFollowers\(__fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are followers of the specified user ID.
   - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to follow another user.
@@ -102,9 +105,9 @@
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
-    Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
+    Causes the source user to mute the target user. The source user ID must match the currently authenticated user ID.
   - [unmuteUser(sourceUserId:​targetUserId:​)](./unmuteUser\(sourceUserId_targetUserId_\)):
-    Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
+    Causes the source user to mute the target user. The source user ID must match the currently authenticated user ID.
   - [getTweet(\_:​fields:​expansions:​)](./getTweet\(__fields_expansions_\))
   - [getTweets(\_:​fields:​expansions:​)](./getTweets\(__fields_expansions_\))
   - [getUser(\_:​fields:​expansions:​tweetFields:​)](./getUser\(__fields_expansions_tweetFields_\)):

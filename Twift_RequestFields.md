@@ -1,5 +1,7 @@
 # Twift.RequestFields
 
+A set of fields to request values for on Twitter API objects
+
 ``` swift
 struct RequestFields 
 ```
@@ -28,11 +30,15 @@ public init(userFields: Set<User.Fields>? = nil,
 
 ### `userFields`
 
+The fields to request for Users
+
 ``` swift
 public var userFields: Set<User.Fields>?
 ```
 
 ### `tweetFields`
+
+The fields to request for Tweets
 
 ``` swift
 public var tweetFields: Set<Tweet.Fields>?
@@ -40,11 +46,15 @@ public var tweetFields: Set<Tweet.Fields>?
 
 ### `pollFields`
 
+The fields to request for Polls
+
 ``` swift
 public var pollFields: Set<Poll.Fields>?
 ```
 
 ### `mediaFields`
+
+The fields to request for Media
 
 ``` swift
 public var mediaFields: Set<Media.Fields>?
@@ -52,12 +62,8 @@ public var mediaFields: Set<Media.Fields>?
 
 ### `placeFields`
 
+The fields to request for place information
+
 ``` swift
 public var placeFields: Set<Place.Fields>?
-```
-
-### `queryItems`
-
-``` swift
-public var queryItems: [URLQueryItem] 
 ```
