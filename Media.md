@@ -20,6 +20,8 @@ public typealias ID = String
 
 ### `mediaKey`
 
+Unique identifier of the expanded media content.
+
 ``` swift
 public let mediaKey: ID
 ```
@@ -32,11 +34,15 @@ public var id: ID
 
 ### `type`
 
+Type of content (animated\_gif, photo, video).
+
 ``` swift
 public let type: MediaType
 ```
 
 ### `durationMs`
+
+Available when type is video. Duration in milliseconds of the video.
 
 ``` swift
 public let durationMs: Int?
@@ -44,11 +50,16 @@ public let durationMs: Int?
 
 ### `height`
 
+Height of this content in pixels.
+
 ``` swift
 public let height: Int?
 ```
 
 ### `nonPublicMetrics`
+
+Non-public engagement metrics for the media content at the time of the request.
+Requires user context authentication.
 
 ``` swift
 public let nonPublicMetrics: Metrics?
@@ -56,11 +67,17 @@ public let nonPublicMetrics: Metrics?
 
 ### `organicMetrics`
 
+Engagement metrics for the media content, tracked in an organic context, at the time of the request.
+Requires user context authentication.
+
 ``` swift
 public let organicMetrics: Metrics?
 ```
 
 ### `promotedMetrics`
+
+Engagement metrics for the media content, tracked in a promoted context, at the time of the request.
+Requires user context authentication.
 
 ``` swift
 public let promotedMetrics: Metrics?
@@ -68,11 +85,15 @@ public let promotedMetrics: Metrics?
 
 ### `publicMetrics`
 
+Public engagement metrics for the media content at the time of the request.
+
 ``` swift
 public let publicMetrics: PublicMetrics?
 ```
 
 ### `width`
+
+Width of this content in pixels.
 
 ``` swift
 public let width: Int?
@@ -80,11 +101,15 @@ public let width: Int?
 
 ### `altText`
 
+A description of an image to enable and support accessibility. Can be up to 1000 characters long. Alt text can only be added to images at the moment.
+
 ``` swift
 public let altText: String?
 ```
 
 ### `previewImageUrl`
+
+URL to the static placeholder preview of this content.
 
 ``` swift
 public let previewImageUrl: URL?
