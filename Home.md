@@ -105,7 +105,8 @@
     Returns a list of users who are followers of the specified user ID.
   - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to follow another user.
-  - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
+  - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\)):
+    Allows a user ID to unfollow another user.
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
