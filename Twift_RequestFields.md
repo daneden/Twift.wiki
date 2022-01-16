@@ -19,11 +19,11 @@ typealias T = User
 ### `init(userFields:tweetFields:pollFields:mediaFields:placeFields:)`
 
 ``` swift
-public init(userFields: Set<User.Fields>? = nil,
-                tweetFields: Set<Tweet.Fields>? = nil,
-                pollFields: Set<Poll.Fields>? = nil,
-                mediaFields: Set<Media.Fields>? = nil,
-                placeFields: Set<Place.Fields>? = nil) 
+public init(userFields: Set<User.Fields> = [],
+                tweetFields: Set<Tweet.Fields> = [],
+                pollFields: Set<Poll.Fields> = [],
+                mediaFields: Set<Media.Fields> = [],
+                placeFields: Set<Place.Fields> = []) 
 ```
 
 ## Properties
@@ -33,7 +33,7 @@ public init(userFields: Set<User.Fields>? = nil,
 The fields to request for Users
 
 ``` swift
-public var userFields: Set<User.Fields>?
+public var userFields: Set<User.Fields>
 ```
 
 ### `tweetFields`
@@ -41,7 +41,7 @@ public var userFields: Set<User.Fields>?
 The fields to request for Tweets
 
 ``` swift
-public var tweetFields: Set<Tweet.Fields>?
+public var tweetFields: Set<Tweet.Fields>
 ```
 
 ### `pollFields`
@@ -49,7 +49,7 @@ public var tweetFields: Set<Tweet.Fields>?
 The fields to request for Polls
 
 ``` swift
-public var pollFields: Set<Poll.Fields>?
+public var pollFields: Set<Poll.Fields>
 ```
 
 ### `mediaFields`
@@ -57,7 +57,7 @@ public var pollFields: Set<Poll.Fields>?
 The fields to request for Media
 
 ``` swift
-public var mediaFields: Set<Media.Fields>?
+public var mediaFields: Set<Media.Fields>
 ```
 
 ### `placeFields`
@@ -65,5 +65,5 @@ public var mediaFields: Set<Media.Fields>?
 The fields to request for place information
 
 ``` swift
-public var placeFields: Set<Place.Fields>?
+public var placeFields: Set<Place.Fields>
 ```

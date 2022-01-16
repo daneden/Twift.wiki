@@ -37,6 +37,7 @@
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet.ReferencedTweet.ReferenceType)
   - [Tweet.ReplyAudience](./Tweet.ReplyAudience)
   - [Tweet.URLEntity](./Tweet.URLEntity)
+  - [TweetExclusion](./TweetExclusion)
   - [Twift](./Twift)
   - [Twift.RequestFields](./Twift.RequestFields)
   - [TwiftError](./TwiftError)
@@ -87,5 +88,6 @@
   - [unblockUser(sourceUserId:targetUserId:)](./unblockUser\(sourceUserId_targetUserId_\))
   - [unfollowUser(sourceUserId:targetUserId:)](./unfollowUser\(sourceUserId_targetUserId_\))
   - [unmuteUser(sourceUserId:targetUserId:)](./unmuteUser\(sourceUserId_targetUserId_\))
+  - [userTimeline(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
 
 </details>
