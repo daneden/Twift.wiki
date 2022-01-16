@@ -40,17 +40,20 @@
     An array of errors returned from the Twitter API
   - [FollowResponse](./FollowResponse):
     A response object containing information relating to a follow status.
-  - [Media](./Media)
+  - [Media](./Media):
+    Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
   - [Media.PublicMetrics](./Media_PublicMetrics)
   - [MuteResponse](./MuteResponse):
     A response object containing information relating to a mute status.
-  - [Place](./Place)
+  - [Place](./Place):
+    The place tagged in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet resource.
   - [GeoJSON](./GeoJSON)
   - [Geo](./Geo):
     An object containing details for a location
   - [Geo.Coordinates](./Geo_Coordinates)
-  - [Poll](./Poll)
+  - [Poll](./Poll):
+    A poll included in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Poll.Option](./Poll_Option)
   - [Tweet](./Tweet)
   - [Tweet.Attachments](./Tweet_Attachments)
