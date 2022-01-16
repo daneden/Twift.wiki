@@ -54,7 +54,8 @@
   - [Geo.Coordinates](./Geo_Coordinates)
   - [Poll](./Poll):
     A poll included in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
-  - [Poll.Option](./Poll_Option)
+  - [Poll.Option](./Poll_Option):
+    A single option in a Tweet poll
   - [Tweet](./Tweet)
   - [Tweet.Attachments](./Tweet_Attachments)
   - [Tweet.Entities](./Tweet_Entities)
