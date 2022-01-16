@@ -6,7 +6,7 @@ public struct User: Codable, Identifiable
 
 ## Inheritance
 
-`Codable`, [`Expandable`](./Expandable), [`Fielded`](./Fielded), `Identifiable`
+`Codable`, [`Fielded`](./Fielded), `Identifiable`
 
 ## Nested Type Aliases
 

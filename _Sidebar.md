@@ -79,7 +79,7 @@
   - [getMutedUsers(for:fields:expansions:paginationToken:maxResults:)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\))
   - [getTweet(\_:fields:expansions:)](./getTweet\(__fields_expansions_\))
   - [getTweets(\_:fields:expansions:)](./getTweets\(__fields_expansions_\))
-  - [getUser(\_:fields:expansions:tweetFields:)](./getUser\(__fields_expansions_tweetFields_\))
+  - [getUser(\_:fields:expansions:)](./getUser\(__fields_expansions_\))
   - [getUserBy(username:fields:expansions:)](./getUserBy\(username_fields_expansions_\))
   - [getUsers(\_:fields:expansions:)](./getUsers\(__fields_expansions_\))
   - [getUsersBy(usernames:fields:expansions:)](./getUsersBy\(usernames_fields_expansions_\))
