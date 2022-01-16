@@ -4,7 +4,10 @@
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
   - [MediaType](./MediaType)
+  - [Media.Fields](./Media_Fields)
+  - [Place.Fields](./Place_Fields)
   - [Poll.VotingStatus](./Poll_VotingStatus)
+  - [Poll.Fields](./Poll_Fields)
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
     The audience that can reply to an associated Tweet
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType):
@@ -25,6 +28,7 @@
     A response object from the Twitter API containing the requested object(s) in the `data` property,  expansions in the `includes` property, and additional information (such as pagination tokens) in the `meta` property
   - [Meta](./Meta):
     An object containing pagination information for paginated requests
+  - [Twift.Fields](./Twift_Fields)
   - [BlockResponse](./BlockResponse):
     A response object containing information relating to a block status.
   - [TwitterAPIError](./TwitterAPIError):
@@ -82,34 +86,34 @@
 
   - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
     Request user credentials by presenting Twitter's web-based authentication flow
-  - [getBlockedUsers(for:​userFields:​expansions:​tweetFields:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_userFields_expansions_tweetFields_paginationToken_maxResults_\)):
+  - [getBlockedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are blocked by the specified user ID.
   - [blockUser(sourceUserId:​targetUserId:​)](./blockUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
   - [unblockUser(sourceUserId:​targetUserId:​)](./unblockUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
-  - [getFollowing(\_:​userFields:​expansions:​tweetFields:​paginationToken:​maxResults:​)](./getFollowing\(__userFields_expansions_tweetFields_paginationToken_maxResults_\)):
+  - [getFollowing(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getFollowing\(__fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users the specified user ID is following.
-  - [getFollowers(\_:​userFields:​tweetFields:​paginationToken:​maxResults:​)](./getFollowers\(__userFields_tweetFields_paginationToken_maxResults_\)):
+  - [getFollowers(\_:​fields:​paginationToken:​maxResults:​)](./getFollowers\(__fields_paginationToken_maxResults_\)):
     Returns a list of users who are followers of the specified user ID.
   - [followUser(sourceUserId:​targetUserId:​)](./followUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to follow another user.
   - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\))
-  - [getMutedUsers(for:​userFields:​expansions:​tweetFields:​paginationToken:​maxResults:​)](./getMutedUsers\(for_userFields_expansions_tweetFields_paginationToken_maxResults_\)):
+  - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
   - [unmuteUser(sourceUserId:​targetUserId:​)](./unmuteUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
-  - [getTweet(\_:​tweetFields:​expansions:​userFields:​)](./getTweet\(__tweetFields_expansions_userFields_\))
-  - [getTweets(\_:​tweetFields:​expansions:​userFields:​)](./getTweets\(__tweetFields_expansions_userFields_\))
-  - [getUser(\_:​userFields:​expansions:​tweetFields:​)](./getUser\(__userFields_expansions_tweetFields_\)):
+  - [getTweet(\_:​fields:​expansions:​)](./getTweet\(__fields_expansions_\))
+  - [getTweets(\_:​fields:​expansions:​)](./getTweets\(__fields_expansions_\))
+  - [getUser(\_:​fields:​expansions:​tweetFields:​)](./getUser\(__fields_expansions_tweetFields_\)):
     Returns a variety of information about a single user specified by the requested ID.
-  - [getUserBy(username:​userFields:​expansions:​tweetFields:​)](./getUserBy\(username_userFields_expansions_tweetFields_\)):
+  - [getUserBy(username:​fields:​expansions:​)](./getUserBy\(username_fields_expansions_\)):
     Returns a variety of information about a single user specified by the requested username.
-  - [getMe(userFields:​expansions:​tweetFields:​)](./getMe\(userFields_expansions_tweetFields_\)):
+  - [getMe(fields:​expansions:​)](./getMe\(fields_expansions_\)):
     Returns a variety of information about the currently-authenticated user
-  - [getUsers(\_:​userFields:​expansions:​tweetFields:​)](./getUsers\(__userFields_expansions_tweetFields_\)):
+  - [getUsers(\_:​fields:​expansions:​)](./getUsers\(__fields_expansions_\)):
     Returns a variety of information about one or more users specified by the requested IDs.
-  - [getUsersBy(usernames:​userFields:​expansions:​tweetFields:​)](./getUsersBy\(usernames_userFields_expansions_tweetFields_\)):
+  - [getUsersBy(usernames:​fields:​expansions:​)](./getUsersBy\(usernames_fields_expansions_\)):
     Returns a variety of information about one or more users specified by the requested usernames (handles).

@@ -15,3 +15,9 @@ public enum VotingStatus: String, RawRepresentable, Codable
 ``` swift
 case closed
 ```
+
+### `open`
+
+``` swift
+case open
+```

@@ -83,3 +83,15 @@ public let width: Int?
 ``` swift
 public let altText: String?
 ```
+
+### `previewImageUrl`
+
+``` swift
+public let previewImageUrl: URL?
+```
+
+### `url`
+
+``` swift
+public let url: URL?
+```
