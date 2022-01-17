@@ -15,7 +15,7 @@ Equivalent to `GET /2/users/by`.
 
   - usernames: A list of usernames (handles) to look up. Up to 100 are allowed in a single request.
   - fields: Any additional fields to include on returned objects
-  - expansions: Objects that should be expanded in the `includes` property
+  - expansions: Objects and their corresponding fields that should be expanded in the `includes` property
 
 ## Returns
 

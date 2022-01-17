@@ -15,7 +15,7 @@ Equivalent to `GET /2/users/by/username/:username`.
 
   - username: The screen name of the user to lookup.
   - fields: Any additional fields to include on returned objects
-  - expansions: Objects that should be expanded in the `includes` property
+  - expansions: Objects and their corresponding fields that should be expanded in the `includes` property
 
 ## Returns
 
