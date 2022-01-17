@@ -1,12 +1,12 @@
 # Media.Fields
 
 ``` swift
-public enum Fields: String, Codable, CaseIterable 
+public enum Fields: String, Codable, CaseIterable, Field 
 ```
 
 ## Inheritance
 
-`CaseIterable`, `Codable`, `String`
+`CaseIterable`, `Codable`, [`Field`](./Field), `String`
 
 ## Enumeration Cases
 

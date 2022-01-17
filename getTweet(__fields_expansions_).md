@@ -4,7 +4,7 @@ Returns a variety of information about a single Tweet specified by the requested
 
 ``` swift
 public func getTweet(_ tweetId: Tweet.ID,
-                       fields: RequestFields? = nil,
+                       fields: Set<Tweet.Fields> = [],
                        expansions: [Tweet.Expansions] = []
   )
 ```

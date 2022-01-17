@@ -1,12 +1,12 @@
 # Place.Fields
 
 ``` swift
-enum Fields: String, Codable, CaseIterable 
+enum Fields: String, Codable, CaseIterable, Field 
 ```
 
 ## Inheritance
 
-`CaseIterable`, `Codable`, `String`
+`CaseIterable`, `Codable`, [`Field`](./Field), `String`
 
 ## Enumeration Cases
 
@@ -44,4 +44,12 @@ case countryCode = "country_code"
 
 ``` swift
 case containedWithin = "contained_within"
+```
+
+## Properties
+
+### `parameterName`
+
+``` swift
+static let parameterName = "place.fields"
 ```

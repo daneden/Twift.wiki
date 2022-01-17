@@ -3,59 +3,59 @@
 Available fields that can be expanded on Tweet objects
 
 ``` swift
-public enum Expansions: String, CaseIterable 
+public enum Expansions: Expansion 
 ```
 
 ## Inheritance
 
-`CaseIterable`, `String`
+[`Expansion`](./Expansion)
 
 ## Enumeration Cases
 
 ### `pollIds`
 
 ``` swift
-case pollIds = "attachments.poll_ids"
+case pollIds(pollFields: Set<Poll.Fields> = [])
 ```
 
 ### `mediaKeys`
 
 ``` swift
-case mediaKeys = "attachments.media_keys"
+case mediaKeys(mediaFields: Set<Media.Fields> = [])
 ```
 
 ### `authorId`
 
 ``` swift
-case authorId = "author_id"
+case authorId(userFields: Set<User.Fields> = [])
 ```
 
 ### `mentionedUsernames`
 
 ``` swift
-case mentionedUsernames = "entities.mentions.username"
+case mentionedUsernames(userFields: Set<User.Fields> = [])
 ```
 
 ### `geoPlaceId`
 
 ``` swift
-case geoPlaceId = "geo.place_id"
+case geoPlaceId(placeFields: Set<Place.Fields> = [])
 ```
 
 ### `inReplyToUserId`
 
 ``` swift
-case inReplyToUserId = "in_reply_to_user_id"
+case inReplyToUserId(userFields: Set<User.Fields> = [])
 ```
 
 ### `referencedTweetsId`
 
 ``` swift
-case referencedTweetsId = "referenced_tweets.id"
+case referencedTweetsId
 ```
 
 ### `referencedTweetsAuthorId`
 
 ``` swift
-case referencedTweetsAuthorId = "referenced_tweets.id.author_id"
+case referencedTweetsAuthorId(userFields: Set<User.Fields> = [])
 ```
