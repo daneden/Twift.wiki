@@ -10,13 +10,13 @@ public enum TweetExclusion: String
 
 ## Enumeration Cases
 
-### `retweets`
+### `replies`
 
 ``` swift
 case replies, retweets
 ```
 
-### `replies`
+### `retweets`
 
 ``` swift
 case replies, retweets

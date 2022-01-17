@@ -118,6 +118,8 @@
     Returns a variety of information about the Tweet specified by the requested ID or list of IDs.
   - [userTimeline(\_:​startTime:​endTime:​exclude:​sinceId:​untilId:​fields:​expansions:​paginationToken:​maxResults:​)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\)):
     Returns Tweets composed by a single user, specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, the most recent 3,200 Tweets can be retrieved.
+  - [userMentions(\_:​startTime:​endTime:​exclude:​sinceId:​untilId:​fields:​expansions:​paginationToken:​maxResults:​)](./userMentions\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\)):
+    Returns Tweets mentioning a single user specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, up to the most recent 800 Tweets can be retrieved.
   - [getUser(\_:​fields:​expansions:​)](./getUser\(__fields_expansions_\)):
     Returns a variety of information about a single user specified by the requested ID.
   - [getUserBy(username:​fields:​expansions:​)](./getUserBy\(username_fields_expansions_\)):

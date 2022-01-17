@@ -27,3 +27,9 @@ The author's Tweet was a reply to the referenced Tweet
 ``` swift
 case repliedTo = "replied_to"
 ```
+
+### `retweeted`
+
+``` swift
+case retweeted
+```
