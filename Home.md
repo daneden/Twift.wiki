@@ -39,6 +39,7 @@
     An array of errors returned from the Twitter API
   - [FollowResponse](./FollowResponse):
     A response object containing information relating to a follow status.
+  - [LikeResponse](./LikeResponse)
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
