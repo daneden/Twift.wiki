@@ -1,5 +1,7 @@
 # User.Entities
 
+Entities in a user's URL or profile description
+
 ``` swift
 public struct Entities: Codable 
 ```

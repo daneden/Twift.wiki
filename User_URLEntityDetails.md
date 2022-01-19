@@ -12,11 +12,15 @@ public struct URLEntityDetails: EntityObject
 
 ### `start`
 
+The start index for this entity in its containing string
+
 ``` swift
 public let start: Int
 ```
 
 ### `end`
+
+The end index for this entity in its containing string
 
 ``` swift
 public let end: Int
@@ -24,17 +28,23 @@ public let end: Int
 
 ### `url`
 
+The UTF-8 text for the url entity
+
 ``` swift
 public let url: String?
 ```
 
 ### `expandedUrl`
 
+The expanded URL, if any
+
 ``` swift
 public let expandedUrl: URL?
 ```
 
 ### `displayUrl`
+
+The UTF-8 display string for the url entity
 
 ``` swift
 public let displayUrl: String?

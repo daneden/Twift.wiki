@@ -86,9 +86,12 @@
     More information: https://help.twitter.com/en/rules-and-policies/tweet-withheld-by-country
   - [User](./User)
   - [User.Includes](./User_Includes)
-  - [User.UserProfileMetrics](./User_UserProfileMetrics)
-  - [User.Entities](./User_Entities)
-  - [User.DescriptionEntity](./User_DescriptionEntity)
+  - [User.UserProfileMetrics](./User_UserProfileMetrics):
+    Public metrics relating to the user
+  - [User.Entities](./User_Entities):
+    Entities in a user's URL or profile description
+  - [User.DescriptionEntity](./User_DescriptionEntity):
+    A structure containing entities found in a user's profile description
   - [User.URLEntity](./User_URLEntity)
   - [User.URLEntityDetails](./User_URLEntityDetails)
 
