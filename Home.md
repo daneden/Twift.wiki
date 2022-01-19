@@ -39,7 +39,8 @@
     An array of errors returned from the Twitter API
   - [FollowResponse](./FollowResponse):
     A response object containing information relating to a follow status.
-  - [LikeResponse](./LikeResponse)
+  - [LikeResponse](./LikeResponse):
+    A response object containing information relating to Like-related API requests
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
@@ -103,6 +104,14 @@
     Allows a user ID to follow another user.
   - [unfollowUser(sourceUserId:​targetUserId:​)](./unfollowUser\(sourceUserId_targetUserId_\)):
     Allows a user ID to unfollow another user.
+  - [likeTweet(\_:​userId:​)](./likeTweet\(__userId_\)):
+    Causes the user ID to Like the target Tweet.
+  - [unlikeTweet(\_:​userId:​)](./unlikeTweet\(__userId_\)):
+    Causes the user ID to unlike the target Tweet.
+  - [getLikingUsers(for:​fields:​expansions:​)](./getLikingUsers\(for_fields_expansions_\)):
+    Allows you to get information about a Tweet’s liking users.
+  - [getLikedTweets(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getLikedTweets\(for_fields_expansions_paginationToken_maxResults_\)):
+    Allows you to get information about a user’s liked Tweets.
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
