@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [BlockResponse](./BlockResponse)
+  - [DeleteResponse](./DeleteResponse)
   - [FollowResponse](./FollowResponse)
   - [Geo](./Geo)
   - [Geo.Coordinates](./Geo.Coordinates)
@@ -23,6 +24,7 @@
   - [Poll.Fields](./Poll.Fields)
   - [Poll.Option](./Poll.Option)
   - [Poll.VotingStatus](./Poll.VotingStatus)
+  - [RetweetResponse](./RetweetResponse)
   - [TagEntity](./TagEntity)
   - [Tweet](./Tweet)
   - [Tweet.AnnotationEntity](./Tweet.AnnotationEntity)
@@ -82,10 +84,13 @@
   - [likeTweet(\_:userId:)](./likeTweet\(__userId_\))
   - [muteUser(sourceUserId:targetUserId:)](./muteUser\(sourceUserId_targetUserId_\))
   - [requestUserCredentials(presentationContextProvider:callbackURL:with:)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\))
+  - [retweet(\_:userId:)](./retweet\(__userId_\))
+  - [retweets(for:fields:expansions:)](./retweets\(for_fields_expansions_\))
   - [unblockUser(sourceUserId:targetUserId:)](./unblockUser\(sourceUserId_targetUserId_\))
   - [unfollowUser(sourceUserId:targetUserId:)](./unfollowUser\(sourceUserId_targetUserId_\))
   - [unlikeTweet(\_:userId:)](./unlikeTweet\(__userId_\))
   - [unmuteUser(sourceUserId:targetUserId:)](./unmuteUser\(sourceUserId_targetUserId_\))
+  - [unretweet(\_:userId:)](./unretweet\(__userId_\))
   - [userMentions(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userMentions\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
   - [userTimeline(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
 

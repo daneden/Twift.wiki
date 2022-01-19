@@ -62,6 +62,8 @@
     A poll included in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Poll.Option](./Poll_Option):
     A single option in a Tweet poll
+  - [RetweetResponse](./RetweetResponse):
+    A Twitter API response object pertaining to Retweet requests
   - [Tweet](./Tweet)
   - [Tweet.Attachments](./Tweet_Attachments)
   - [Tweet.Entities](./Tweet_Entities)
@@ -77,6 +79,8 @@
     Tweet engagement metrics that are visible to everyone on Twitter
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
   - [Tweet.Includes](./Tweet_Includes)
+  - [DeleteResponse](./DeleteResponse):
+    A response object pertaining to requests that delete objects
   - [OAuthCredentials](./OAuthCredentials):
     A structure containing OAuth key and secret tokens
   - [TagEntity](./TagEntity)
@@ -127,6 +131,12 @@
     Causes the source user to mute the target user. The source user ID must match the currently authenticated user ID.
   - [unmuteUser(sourceUserId:​targetUserId:​)](./unmuteUser\(sourceUserId_targetUserId_\)):
     Causes the source user to mute the target user. The source user ID must match the currently authenticated user ID.
+  - [retweet(\_:​userId:​)](./retweet\(__userId_\)):
+    Causes the user ID to Retweet the target Tweet
+  - [unretweet(\_:​userId:​)](./unretweet\(__userId_\)):
+    Causes the user ID to remove the Retweet of a Tweet
+  - [retweets(for:​fields:​expansions:​)](./retweets\(for_fields_expansions_\)):
+    Allows you to get information about who has Retweeted a Tweet.
   - [getTweet(\_:​fields:​expansions:​)](./getTweet\(__fields_expansions_\)):
     Returns a variety of information about a single Tweet specified by the requested ID.
   - [getTweets(\_:​fields:​expansions:​)](./getTweets\(__fields_expansions_\)):
