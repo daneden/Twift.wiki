@@ -1,5 +1,7 @@
 # OAuthCredentials
 
+A structure containing OAuth key and secret tokens
+
 ``` swift
 public struct OAuthCredentials: Codable 
 ```
@@ -20,6 +22,8 @@ public init(key: String, secret: String, userId: String? = nil)
 
 ### `userId`
 
+An optional User ID
+
 ``` swift
-public var userId: String?
+public var userId: User.ID?
 ```

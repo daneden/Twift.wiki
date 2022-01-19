@@ -12,17 +12,23 @@ public enum MediaType: String, Codable, RawRepresentable
 
 ### `animatedGif`
 
+Animated .gif media type
+
 ``` swift
 case animatedGif
 ```
 
 ### `video`
 
+Video media type
+
 ``` swift
 case video
 ```
 
 ### `photo`
+
+Photo media type
 
 ``` swift
 case photo

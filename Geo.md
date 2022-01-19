@@ -30,6 +30,8 @@ public let placeId: String
 
 ### `type`
 
+The GeoJSON type for this object
+
 ``` swift
-public let type: String?
+public let type: GeoJSONType?
 ```

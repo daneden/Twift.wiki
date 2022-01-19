@@ -30,13 +30,15 @@ public let mediaKey: ID
 
 ### `id`
 
+A convenience accessor for the `mediaKey` property mapped to the more standard `id` key path
+
 ``` swift
 public var id: ID 
 ```
 
 ### `type`
 
-Type of content (animated\_gif, photo, video).
+Type of media
 
 ``` swift
 public let type: MediaType
@@ -118,6 +120,8 @@ public let previewImageUrl: URL?
 ```
 
 ### `url`
+
+URL to the media content
 
 ``` swift
 public let url: URL?

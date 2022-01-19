@@ -1,5 +1,7 @@
 # Media.Fields
 
+Additional fields that can be requested for media objects
+
 ``` swift
 public enum Fields: String, Codable, CaseIterable, Field 
 ```

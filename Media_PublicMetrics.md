@@ -12,6 +12,8 @@ public struct PublicMetrics: Codable
 
 ### `viewCount`
 
+The number of views the media has received
+
 ``` swift
 public let viewCount: Int
 ```

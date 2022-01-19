@@ -1,5 +1,7 @@
 # Place.Fields
 
+Additional fields that can be requested for Place objects
+
 ``` swift
 enum Fields: String, Codable, CaseIterable, Field 
 ```

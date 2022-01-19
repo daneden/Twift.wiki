@@ -6,6 +6,7 @@
   - [Geo](./Geo)
   - [Geo.Coordinates](./Geo.Coordinates)
   - [GeoJSON](./GeoJSON)
+  - [GeoJSONType](./GeoJSONType)
   - [LikeResponse](./LikeResponse)
   - [Media](./Media)
   - [Media.Fields](./Media.Fields)

@@ -4,8 +4,11 @@
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
   - [MediaType](./MediaType)
-  - [Media.Fields](./Media_Fields)
-  - [Place.Fields](./Place_Fields)
+  - [Media.Fields](./Media_Fields):
+    Additional fields that can be requested for media objects
+  - [GeoJSONType](./GeoJSONType)
+  - [Place.Fields](./Place_Fields):
+    Additional fields that can be requested for Place objects
   - [Poll.VotingStatus](./Poll_VotingStatus)
   - [Poll.Fields](./Poll_Fields)
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
@@ -72,7 +75,8 @@
     Tweet engagement metrics that are visible to everyone on Twitter
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
   - [Tweet.Includes](./Tweet_Includes)
-  - [OAuthCredentials](./OAuthCredentials)
+  - [OAuthCredentials](./OAuthCredentials):
+    A structure containing OAuth key and secret tokens
   - [TagEntity](./TagEntity)
   - [MentionEntity](./MentionEntity)
   - [WithheldInformation](./WithheldInformation):
