@@ -3,6 +3,9 @@
   - [Twift](./Twift)
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
+  - [List.Fields](./List_Fields):
+    Additional fields that can be requested for List objects
+  - [List.Expansions](./List_Expansions)
   - [MediaType](./MediaType)
   - [Media.Fields](./Media_Fields):
     Additional fields that can be requested for media objects
@@ -46,6 +49,10 @@
     A response object containing information relating to a follow status.
   - [LikeResponse](./LikeResponse):
     A response object containing information relating to Like-related API requests
+  - [List](./List):
+    The list object contains Twitter Lists metadata describing the referenced List. The List object is the primary object returned in the List lookup endpoint.
+  - [List.Includes](./List_Includes)
+  - [ListMembershipResponse](./ListMembershipResponse)
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
@@ -125,6 +132,22 @@
     Allows you to get information about a Tweet’s liking users.
   - [getLikedTweets(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getLikedTweets\(for_fields_expansions_paginationToken_maxResults_\)):
     Allows you to get information about a user’s liked Tweets.
+  - [getListTweets(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getListTweets\(__fields_expansions_paginationToken_maxResults_\)):
+    Returns a list of Tweets from the specified List.
+  - [getList(\_:​fields:​expansions:​)](./getList\(__fields_expansions_\)):
+    Returns the details of a specified List.
+  - [getUserOwnedLists(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getUserOwnedLists\(__fields_expansions_paginationToken_maxResults_\)):
+    Returns all Lists owned by the specified user.
+  - [deleteList(\_:​)](./deleteList\(__\)):
+    Enables the authenticated user to delete a List that they own.
+  - [getListMemberships(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getListMemberships\(for_fields_expansions_paginationToken_maxResults_\)):
+    Returns all Lists a specified user is a member of.
+  - [getListMembers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getListMembers\(for_fields_expansions_paginationToken_maxResults_\)):
+    Returns a list of users who are members of the specified List.
+  - [deleteListMember(\_:​from:​)](./deleteListMember\(__from_\)):
+    Enables the authenticated user to remove a member from a List they own.
+  - [addListMember(\_:​to:​)](./addListMember\(__to_\)):
+    Enables the authenticated user to add a member to a List they own.
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
@@ -145,6 +168,8 @@
     Returns Tweets composed by a single user, specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, the most recent 3,200 Tweets can be retrieved.
   - [userMentions(\_:​startTime:​endTime:​exclude:​sinceId:​untilId:​fields:​expansions:​paginationToken:​maxResults:​)](./userMentions\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\)):
     Returns Tweets mentioning a single user specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, up to the most recent 800 Tweets can be retrieved.
+  - [deleteTweet(\_:​)](./deleteTweet\(__\)):
+    Allows a user or authenticated user ID to delete a Tweet.
   - [getUser(\_:​fields:​expansions:​)](./getUser\(__fields_expansions_\)):
     Returns a variety of information about a single user specified by the requested ID.
   - [getUserBy(username:​fields:​expansions:​)](./getUserBy\(username_fields_expansions_\)):
