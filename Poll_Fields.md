@@ -1,5 +1,7 @@
 # Poll.Fields
 
+Additional fields that can be requested on Poll objects
+
 ``` swift
 public enum Fields: String, Codable, CaseIterable, Field 
 ```

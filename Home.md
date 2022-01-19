@@ -9,8 +9,10 @@
   - [GeoJSONType](./GeoJSONType)
   - [Place.Fields](./Place_Fields):
     Additional fields that can be requested for Place objects
-  - [Poll.VotingStatus](./Poll_VotingStatus)
-  - [Poll.Fields](./Poll_Fields)
+  - [Poll.VotingStatus](./Poll_VotingStatus):
+    The voting status for the associated poll
+  - [Poll.Fields](./Poll_Fields):
+    Additional fields that can be requested on Poll objects
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
     The audience that can reply to an associated Tweet
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType):
