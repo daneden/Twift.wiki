@@ -6,7 +6,7 @@ Request user credentials by presenting Twitter's web-based authentication flow
 public func requestUserCredentials(
     presentationContextProvider: ASWebAuthenticationPresentationContextProviding? = nil,
     callbackURL: URL,
-    with completion: @escaping (RequestAuthenticationCompletion) -> Void
+    with completion: @escaping ((userCredentials: OAuthCredentials?, error: Error?)) -> Void
   )
 ```
 

@@ -61,13 +61,6 @@
 </details>
 
 <details>
-<summary>Global Typealiases</summary>
-
-  - [RequestAuthenticationCompletion](./RequestAuthenticationCompletion)
-
-</details>
-
-<details>
 <summary>Global Functions</summary>
 
   - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))

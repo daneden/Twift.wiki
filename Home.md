@@ -85,10 +85,6 @@
   - [User.URLEntity](./User_URLEntity)
   - [User.URLEntityDetails](./User_URLEntityDetails)
 
-# Global Typealiases
-
-  - [RequestAuthenticationCompletion](./RequestAuthenticationCompletion)
-
 # Global Functions
 
   - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
