@@ -4,7 +4,7 @@ Allows you to get information about who has Retweeted a Tweet.
 
 ``` swift
 public func retweets(for tweetId: Tweet.ID,
-                       fields: Set<User.Fields>,
+                       fields: Set<User.Field>,
                        expansions: [User.Expansions]
   )
 ```

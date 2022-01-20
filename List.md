@@ -18,6 +18,12 @@ public struct List: Codable, Identifiable
 public typealias ID = String
 ```
 
+### `Field`
+
+``` swift
+public typealias Field = PartialKeyPath<Self>
+```
+
 ## Properties
 
 ### `id`

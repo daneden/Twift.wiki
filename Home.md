@@ -3,32 +3,20 @@
   - [Twift](./Twift)
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
-  - [List.Fields](./List_Fields):
-    Additional fields that can be requested for List objects
   - [List.Expansions](./List_Expansions)
   - [MediaType](./MediaType)
-  - [Media.Fields](./Media_Fields):
-    Additional fields that can be requested for media objects
   - [GeoJSONType](./GeoJSONType)
-  - [Place.Fields](./Place_Fields):
-    Additional fields that can be requested for Place objects
   - [Poll.VotingStatus](./Poll_VotingStatus):
     The voting status for the associated poll
-  - [Poll.Fields](./Poll_Fields):
-    Additional fields that can be requested on Poll objects
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
     The audience that can reply to an associated Tweet
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType):
     The type of reference for referenced Tweets
-  - [Tweet.Fields](./Tweet_Fields):
-    Optional fields that can be requested for Tweet objects
   - [Tweet.Expansions](./Tweet_Expansions):
     Available fields that can be expanded on Tweet objects
   - [TweetExclusion](./TweetExclusion)
   - [WithheldInformation.Scope](./WithheldInformation_Scope):
     Scopes for withheld information
-  - [User.Fields](./User_Fields):
-    Available additional fields for the `User` type
   - [User.Expansions](./User_Expansions):
     Available object expansions for the `User` type
   - [TwitterAPIData](./TwitterAPIData):

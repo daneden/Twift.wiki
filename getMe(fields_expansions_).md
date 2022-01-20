@@ -3,7 +3,7 @@
 Returns a variety of information about the currently-authenticated user
 
 ``` swift
-public func getMe(fields: Set<User.Fields> = [],
+public func getMe(fields: Set<User.Field> = [],
                     expansions: [User.Expansions] = []
   )
 ```

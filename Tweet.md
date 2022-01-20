@@ -6,7 +6,7 @@ public struct Tweet: Codable, Identifiable
 
 ## Inheritance
 
-`Codable`, [`Expandable`](./Expandable), `Identifiable`, [`PrivateFields`](./PrivateFields)
+`Codable`, [`Expandable`](./Expandable), `Identifiable`, [`PrivateFielded`](./PrivateFielded)
 
 ## Nested Type Aliases
 
@@ -14,6 +14,12 @@ public struct Tweet: Codable, Identifiable
 
 ``` swift
 public typealias ID = String
+```
+
+### `Field`
+
+``` swift
+public typealias Field = PartialKeyPath<Self>
 ```
 
 ## Properties
@@ -175,7 +181,22 @@ public let withheld: WithheldInformation?
 Publicly-available fields
 
 ``` swift
-public static var publicFields: [Fields] 
+public static var publicFields: Set<Field> = [
+    \.attachments,
+     \.authorId,
+     \.conversationId,
+     \.createdAt,
+     \.entities,
+     \.geo,
+     \.inReplyToUserId,
+     \.lang,
+     \.publicMetrics,
+     \.possiblySensitive,
+     \.referencedTweets,
+     \.replySettings,
+     \.source,
+     \.withheld
+  ]
 ```
 
 ### `privateFields`
@@ -183,5 +204,9 @@ public static var publicFields: [Fields]
 Fields that are only visible to the Tweet author or promoter
 
 ``` swift
-public static var privateFields: [Fields] 
+public static var privateFields: Set<Field> = [
+    \.nonPublicMetrics,
+     \.organicMetrics,
+     \.promotedMetrics
+  ]
 ```

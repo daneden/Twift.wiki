@@ -16,6 +16,12 @@ public struct User: Codable, Identifiable
 public typealias ID = String
 ```
 
+### `Field`
+
+``` swift
+public typealias Field = PartialKeyPath<User>
+```
+
 ## Properties
 
 ### `id`

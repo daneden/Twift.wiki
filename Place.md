@@ -8,7 +8,7 @@ public struct Place: Codable, Identifiable
 
 ## Inheritance
 
-`Codable`, `Identifiable`
+`Codable`, [`Fielded`](./Fielded), `Identifiable`
 
 ## Nested Type Aliases
 
@@ -16,6 +16,12 @@ public struct Place: Codable, Identifiable
 
 ``` swift
 public typealias ID = String
+```
+
+### `Field`
+
+``` swift
+public typealias Field = PartialKeyPath<Self>
 ```
 
 ## Properties

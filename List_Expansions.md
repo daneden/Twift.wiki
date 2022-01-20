@@ -13,5 +13,5 @@ public enum Expansions: Expansion
 ### `ownerId`
 
 ``` swift
-case ownerId(fields: Set<User.Fields>)
+case ownerId(fields: Set<User.Field>)
 ```

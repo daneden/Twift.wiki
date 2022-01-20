@@ -4,7 +4,7 @@ Returns a list of users who are members of the specified List.
 
 ``` swift
 public func getListMembers(for listId: List.ID,
-                             fields: Set<User.Fields>,
+                             fields: Set<User.Field>,
                              expansions: [User.Expansions],
                              paginationToken: String?,
                              maxResults: Int = 100

@@ -15,5 +15,5 @@ public enum Expansions: Expansion
 ### `pinnedTweetId`
 
 ``` swift
-case pinnedTweetId(tweetFields: Set<Tweet.Fields> = [])
+case pinnedTweetId(tweetFields: Set<Tweet.Field> = [])
 ```

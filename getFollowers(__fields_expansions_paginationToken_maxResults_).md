@@ -4,7 +4,7 @@ Returns a list of users who are followers of the specified user ID.
 
 ``` swift
 public func getFollowers(_ userId: User.ID,
-                           fields: Set<User.Fields> = [],
+                           fields: Set<User.Field> = [],
                            expansions: [User.Expansions] = [],
                            paginationToken: String? = nil,
                            maxResults: Int = 100

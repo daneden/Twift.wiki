@@ -9,7 +9,7 @@ public func userTimeline(_ userId: User.ID,
                            exclude: [TweetExclusion]? = nil,
                            sinceId: Tweet.ID? = nil,
                            untilId: Tweet.ID? = nil,
-                           fields: Set<Tweet.Fields> = [],
+                           fields: Set<Tweet.Field> = [],
                            expansions: [Tweet.Expansions] = [],
                            paginationToken: String? = nil,
                            maxResults: Int = 10

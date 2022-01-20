@@ -18,6 +18,12 @@ public struct Media: Codable, Identifiable
 public typealias ID = String
 ```
 
+### `Field`
+
+``` swift
+public typealias Field = PartialKeyPath<Self>
+```
+
 ## Properties
 
 ### `mediaKey`

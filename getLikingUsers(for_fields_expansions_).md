@@ -4,7 +4,7 @@ Allows you to get information about a Tweet’s liking users.
 
 ``` swift
 public func getLikingUsers(for tweetId: Tweet.ID,
-                      fields: Set<User.Fields> = [],
+                      fields: Set<User.Field> = [],
                       expansions: [User.Expansions]
   )
 ```
