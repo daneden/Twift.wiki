@@ -15,7 +15,9 @@
   - [ListMembershipResponse](./ListMembershipResponse)
   - [Media](./Media)
   - [Media.Metrics](./Media.Metrics)
+  - [Media.MimeType](./Media.MimeType)
   - [Media.PublicMetrics](./Media.PublicMetrics)
+  - [MediaFinalizeResponse](./MediaFinalizeResponse)
   - [MediaType](./MediaType)
   - [MentionEntity](./MentionEntity)
   - [Meta](./Meta)
@@ -99,6 +101,7 @@
   - [unlikeTweet(\_:userId:)](./unlikeTweet\(__userId_\))
   - [unmuteUser(sourceUserId:targetUserId:)](./unmuteUser\(sourceUserId_targetUserId_\))
   - [unretweet(\_:userId:)](./unretweet\(__userId_\))
+  - [upload(imageData:mimeType:)](./upload\(imageData_mimeType_\))
   - [userMentions(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userMentions\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
   - [userTimeline(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
 

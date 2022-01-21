@@ -5,6 +5,7 @@
     The error types relating to Twift instances and methods.
   - [List.Expansions](./List_Expansions)
   - [MediaType](./MediaType)
+  - [Media.MimeType](./Media_MimeType)
   - [GeoJSONType](./GeoJSONType)
   - [Poll.VotingStatus](./Poll_VotingStatus):
     The voting status for the associated poll
@@ -41,6 +42,7 @@
     The list object contains Twitter Lists metadata describing the referenced List. The List object is the primary object returned in the List lookup endpoint.
   - [List.Includes](./List_Includes)
   - [ListMembershipResponse](./ListMembershipResponse)
+  - [MediaFinalizeResponse](./MediaFinalizeResponse)
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
@@ -136,6 +138,7 @@
     Enables the authenticated user to remove a member from a List they own.
   - [addListMember(\_:​to:​)](./addListMember\(__to_\)):
     Enables the authenticated user to add a member to a List they own.
+  - [upload(imageData:​mimeType:​)](./upload\(imageData_mimeType_\))
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
