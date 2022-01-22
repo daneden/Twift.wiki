@@ -34,6 +34,8 @@
   - [Poll.Option](./Poll.Option)
   - [Poll.VotingStatus](./Poll.VotingStatus)
   - [RetweetResponse](./RetweetResponse)
+  - [Space](./Space)
+  - [Space.Expansions](./Space.Expansions)
   - [TagEntity](./TagEntity)
   - [Tweet](./Tweet)
   - [Tweet.AnnotationEntity](./Tweet.AnnotationEntity)

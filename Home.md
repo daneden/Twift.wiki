@@ -9,23 +9,24 @@
     A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
+  - [TweetExclusion](./TweetExclusion)
   - [List.Expansions](./List_Expansions)
   - [MediaType](./MediaType)
   - [Media.MimeType](./Media_MimeType)
   - [GeoJSONType](./GeoJSONType)
   - [Poll.VotingStatus](./Poll_VotingStatus):
     The voting status for the associated poll
+  - [Space.Expansions](./Space_Expansions)
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
     The audience that can reply to an associated Tweet
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType):
     The type of reference for referenced Tweets
   - [Tweet.Expansions](./Tweet_Expansions):
     Available fields that can be expanded on Tweet objects
-  - [TweetExclusion](./TweetExclusion)
-  - [WithheldInformation.Scope](./WithheldInformation_Scope):
-    Scopes for withheld information
   - [User.Expansions](./User_Expansions):
     Available object expansions for the `User` type
+  - [WithheldInformation.Scope](./WithheldInformation_Scope):
+    Scopes for withheld information
   - [TwitterAPIData](./TwitterAPIData):
     The response object from the Twitter API containing the requested object(s) in the `data` property
   - [TwitterAPIDataAndMeta](./TwitterAPIDataAndMeta):
@@ -46,20 +47,26 @@
     A response object containing information relating to a follow status.
   - [LikeResponse](./LikeResponse):
     A response object containing information relating to Like-related API requests
-  - [List](./List):
-    The list object contains Twitter Lists metadata describing the referenced List. The List object is the primary object returned in the List lookup endpoint.
-  - [List.Includes](./List_Includes)
   - [ListMembershipResponse](./ListMembershipResponse):
     A response object containing information relating to a list membership request.
   - [PinnedResponse](./PinnedResponse):
     A response object containing information relating to a pinned list request.
   - [MediaFinalizeResponse](./MediaFinalizeResponse)
+  - [MuteResponse](./MuteResponse):
+    A response object containing information relating to a mute status.
+  - [RetweetResponse](./RetweetResponse):
+    A Twitter API response object pertaining to Retweet requests
+  - [DeleteResponse](./DeleteResponse):
+    A response object pertaining to requests that delete objects
+  - [HiddenResponse](./HiddenResponse):
+    A response object pertaining to requests for hiding/unhiding Tweets
+  - [List](./List):
+    The list object contains Twitter Lists metadata describing the referenced List. The List object is the primary object returned in the List lookup endpoint.
+  - [List.Includes](./List_Includes)
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
   - [Media.PublicMetrics](./Media_PublicMetrics)
-  - [MuteResponse](./MuteResponse):
-    A response object containing information relating to a mute status.
   - [Place](./Place):
     The place tagged in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet resource.
   - [GeoJSON](./GeoJSON)
@@ -70,8 +77,8 @@
     A poll included in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Poll.Option](./Poll_Option):
     A single option in a Tweet poll
-  - [RetweetResponse](./RetweetResponse):
-    A Twitter API response object pertaining to Retweet requests
+  - [Space](./Space):
+    Spaces allow expression and interaction via live audio conversations. The Space data dictionary contains relevant metadata about a Space; all the details are updated in real time.
   - [FilteredStreamRuleMeta](./FilteredStreamRuleMeta):
     An object containing data relating to the creation and deletion of filtered stream rules
   - [FilteredStreamRuleMeta.Summary](./FilteredStreamRuleMeta_Summary)
@@ -93,19 +100,6 @@
     Tweet engagement metrics that are visible to everyone on Twitter
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
   - [Tweet.Includes](./Tweet_Includes)
-  - [DeleteResponse](./DeleteResponse):
-    A response object pertaining to requests that delete objects
-  - [HiddenResponse](./HiddenResponse):
-    A response object pertaining to requests for hiding/unhiding Tweets
-  - [OAuthCredentials](./OAuthCredentials):
-    A structure containing OAuth key and secret tokens
-  - [TagEntity](./TagEntity):
-    A tag entity (such as a hashtag or cashtag) found in a string, with indices in its parent string
-  - [MentionEntity](./MentionEntity):
-    An @username mention entity found in a string, with indices in its parent string
-  - [WithheldInformation](./WithheldInformation):
-    Information about reasons why and/or countries where the associated content is withheld
-    More information: https://help.twitter.com/en/rules-and-policies/tweet-withheld-by-country
   - [User](./User)
   - [User.Includes](./User_Includes)
   - [User.UserProfileMetrics](./User_UserProfileMetrics):
@@ -116,6 +110,15 @@
     A structure containing entities found in a user's profile description
   - [User.URLEntity](./User_URLEntity)
   - [User.URLEntityDetails](./User_URLEntityDetails)
+  - [OAuthCredentials](./OAuthCredentials):
+    A structure containing OAuth key and secret tokens
+  - [TagEntity](./TagEntity):
+    A tag entity (such as a hashtag or cashtag) found in a string, with indices in its parent string
+  - [MentionEntity](./MentionEntity):
+    An @username mention entity found in a string, with indices in its parent string
+  - [WithheldInformation](./WithheldInformation):
+    Information about reasons why and/or countries where the associated content is withheld
+    More information: https://help.twitter.com/en/rules-and-policies/tweet-withheld-by-country
 
 # Global Functions
 
