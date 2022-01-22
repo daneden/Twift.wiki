@@ -31,6 +31,8 @@ public let scope: Scope?
 
 ### `copyright`
 
+Whether the associated content is withheld due to copyright laws
+
 ``` swift
 public let copyright: Bool?
 ```

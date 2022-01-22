@@ -91,8 +91,10 @@
     A response object pertaining to requests for hiding/unhiding Tweets
   - [OAuthCredentials](./OAuthCredentials):
     A structure containing OAuth key and secret tokens
-  - [TagEntity](./TagEntity)
-  - [MentionEntity](./MentionEntity)
+  - [TagEntity](./TagEntity):
+    A tag entity (such as a hashtag or cashtag) found in a string, with indices in its parent string
+  - [MentionEntity](./MentionEntity):
+    An @username mention entity found in a string, with indices in its parent string
   - [WithheldInformation](./WithheldInformation):
     Information about reasons why and/or countries where the associated content is withheld
     More information: https://help.twitter.com/en/rules-and-policies/tweet-withheld-by-country

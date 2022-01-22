@@ -13,6 +13,8 @@ public class Twift: NSObject, ObservableObject
 
 ### `init(_:)`
 
+Initialise an instance with the specified authentication type
+
 ``` swift
 public init(_ authenticationType: AuthenticationType) 
 ```
@@ -20,6 +22,8 @@ public init(_ authenticationType: AuthenticationType)
 ## Properties
 
 ### `authenticationType`
+
+The type of authentication access for this Twift instance
 
 ``` swift
 public let authenticationType: AuthenticationType
