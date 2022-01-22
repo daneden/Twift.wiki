@@ -76,6 +76,8 @@
     An object containing data relating to the creation and deletion of filtered stream rules
   - [FilteredStreamRuleMeta.Summary](./FilteredStreamRuleMeta_Summary)
   - [FilteredStreamRule](./FilteredStreamRule)
+  - [MutableFilteredStreamRule](./MutableFilteredStreamRule):
+    A mutable version of `FilteredStreamRule` for creating new rules
   - [Tweet](./Tweet)
   - [Tweet.Attachments](./Tweet_Attachments)
   - [Tweet.Entities](./Tweet_Entities)

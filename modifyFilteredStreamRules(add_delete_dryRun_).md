@@ -3,7 +3,7 @@
 Add or delete rules to your stream.
 
 ``` swift
-public func modifyFilteredStreamRules(add: [FilteredStreamRule] = [],
+public func modifyFilteredStreamRules(add: [MutableFilteredStreamRule] = [],
                                         delete: [FilteredStreamRule.ID] = [],
                                         dryRun: Bool = false
   )

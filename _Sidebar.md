@@ -25,6 +25,7 @@
   - [MediaType](./MediaType)
   - [MentionEntity](./MentionEntity)
   - [Meta](./Meta)
+  - [MutableFilteredStreamRule](./MutableFilteredStreamRule)
   - [MuteResponse](./MuteResponse)
   - [OAuthCredentials](./OAuthCredentials)
   - [PinnedResponse](./PinnedResponse)
