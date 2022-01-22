@@ -1,6 +1,10 @@
 # Types
 
+  - [Twift.Authentication](./Twift_Authentication)
   - [Twift](./Twift)
+  - [Twift.AuthenticationType](./Twift_AuthenticationType)
+  - [Twift.AuthenticationTypeRepresentation](./Twift_AuthenticationTypeRepresentation):
+    A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
   - [List.Expansions](./List_Expansions)
@@ -98,8 +102,6 @@
 
 # Global Functions
 
-  - [requestUserCredentials(presentationContextProvider:​callbackURL:​with:​)](./requestUserCredentials\(presentationContextProvider_callbackURL_with_\)):
-    Request user credentials by presenting Twitter's web-based authentication flow
   - [getBlockedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are blocked by the specified user ID.
   - [blockUser(sourceUserId:​targetUserId:​)](./blockUser\(sourceUserId_targetUserId_\)):

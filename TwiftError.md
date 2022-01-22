@@ -3,21 +3,21 @@
 The error types relating to Twift instances and methods.
 
 ``` swift
-public enum TwiftError: LocalizedError 
+public enum TwiftError: Error 
 ```
 
 ## Inheritance
 
-`LocalizedError`
+`Error`
 
 ## Enumeration Cases
 
-### `MissingCredentialsError`
+### `WrongAuthenticationType`
 
 This error is thrown when there is an attempt to make a request without the right credentials (usually either a bearer token or client & user credentials)
 
 ``` swift
-case MissingCredentialsError
+case WrongAuthenticationType(needs: Twift.AuthenticationTypeRepresentation)
 ```
 
 ### `OAuthTokenError`
@@ -46,10 +46,10 @@ case RangeOutOfBoundsError(min: Int = 1, max: Int = 1000, fieldName: String, act
 
 ## Properties
 
-### `localizedDescription`
+### `description`
 
 The human-readable description for the error
 
 ``` swift
-public var localizedDescription: String 
+public var description: String 
 ```
