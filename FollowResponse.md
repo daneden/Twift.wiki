@@ -14,7 +14,7 @@ public struct FollowResponse: Codable
 
 ### `following`
 
-Indicates whether the id is following the specified user as a result of this request. This value is false if the target user does not have public Tweets, as they will have to approve the follower request.
+Indicates whether the id is following the specified object (User or List) as a result of this request. This value is false if the target is a user without public Tweets, as they will have to approve the follower request.
 
 ``` swift
 public let following: Bool

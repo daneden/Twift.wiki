@@ -47,7 +47,10 @@
   - [List](./List):
     The list object contains Twitter Lists metadata describing the referenced List. The List object is the primary object returned in the List lookup endpoint.
   - [List.Includes](./List_Includes)
-  - [ListMembershipResponse](./ListMembershipResponse)
+  - [ListMembershipResponse](./ListMembershipResponse):
+    A response object containing information relating to a list membership request.
+  - [PinnedResponse](./PinnedResponse):
+    A response object containing information relating to a pinned list request.
   - [MediaFinalizeResponse](./MediaFinalizeResponse)
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
@@ -84,6 +87,8 @@
   - [Tweet.Includes](./Tweet_Includes)
   - [DeleteResponse](./DeleteResponse):
     A response object pertaining to requests that delete objects
+  - [HiddenResponse](./HiddenResponse):
+    A response object pertaining to requests for hiding/unhiding Tweets
   - [OAuthCredentials](./OAuthCredentials):
     A structure containing OAuth key and secret tokens
   - [TagEntity](./TagEntity)
@@ -142,6 +147,20 @@
     Enables the authenticated user to remove a member from a List they own.
   - [addListMember(\_:​to:​)](./addListMember\(__to_\)):
     Enables the authenticated user to add a member to a List they own.
+  - [unfollowList(\_:​userId:​)](./unfollowList\(__userId_\)):
+    Enables the authenticated user to unfollow a List.
+  - [followList(\_:​userId:​)](./followList\(__userId_\)):
+    Enables the authenticated user to follow a List.
+  - [getListFollowers(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getListFollowers\(__fields_expansions_paginationToken_maxResults_\)):
+    Returns a list of users who are followers of the specified List.
+  - [getFollowedLists(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getFollowedLists\(__fields_expansions_paginationToken_maxResults_\)):
+    Returns all Lists a specified user follows.
+  - [pinList(\_:​userId:​)](./pinList\(__userId_\)):
+    Enables the authenticated user to pin a List.
+  - [unpinList(\_:​userId:​)](./unpinList\(__userId_\)):
+    Enables the authenticated user to unpin a List.
+  - [getPinnedLists(\_:​fields:​expansions:​)](./getPinnedLists\(__fields_expansions_\)):
+    Returns all Lists a specified user has pinned.
   - [upload(imageData:​mimeType:​)](./upload\(imageData_mimeType_\))
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
@@ -155,16 +174,22 @@
     Causes the user ID to remove the Retweet of a Tweet
   - [retweets(for:​fields:​expansions:​)](./retweets\(for_fields_expansions_\)):
     Allows you to get information about who has Retweeted a Tweet.
+  - [searchRecentTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchRecentTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
+    The recent search endpoint returns Tweets from the last seven days that match a search query.
   - [getTweet(\_:​fields:​expansions:​)](./getTweet\(__fields_expansions_\)):
     Returns a variety of information about a single Tweet specified by the requested ID.
   - [getTweets(\_:​fields:​expansions:​)](./getTweets\(__fields_expansions_\)):
     Returns a variety of information about the Tweet specified by the requested ID or list of IDs.
   - [userTimeline(\_:​startTime:​endTime:​exclude:​sinceId:​untilId:​fields:​expansions:​paginationToken:​maxResults:​)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\)):
     Returns Tweets composed by a single user, specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, the most recent 3,200 Tweets can be retrieved.
-  - [userMentions(\_:​startTime:​endTime:​exclude:​sinceId:​untilId:​fields:​expansions:​paginationToken:​maxResults:​)](./userMentions\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\)):
+  - [userMentions(\_:​fields:​expansions:​startTime:​endTime:​exclude:​sinceId:​untilId:​paginationToken:​maxResults:​)](./userMentions\(__fields_expansions_startTime_endTime_exclude_sinceId_untilId_paginationToken_maxResults_\)):
     Returns Tweets mentioning a single user specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, up to the most recent 800 Tweets can be retrieved.
   - [deleteTweet(\_:​)](./deleteTweet\(__\)):
     Allows a user or authenticated user ID to delete a Tweet.
+  - [hideReply(\_:​)](./hideReply\(__\)):
+    Hides a reply to a Tweet.
+  - [unhideReply(\_:​)](./unhideReply\(__\)):
+    Unhides a reply to a Tweet.
   - [getUser(\_:​fields:​expansions:​)](./getUser\(__fields_expansions_\)):
     Returns a variety of information about a single user specified by the requested ID.
   - [getUserBy(username:​fields:​expansions:​)](./getUserBy\(username_fields_expansions_\)):
