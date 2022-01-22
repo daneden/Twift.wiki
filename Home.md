@@ -28,6 +28,8 @@
     Available object expansions for the `User` type
   - [TwitterAPIData](./TwitterAPIData):
     The response object from the Twitter API containing the requested object(s) in the `data` property
+  - [TwitterAPIDataAndMeta](./TwitterAPIDataAndMeta):
+    The response object from the Twitter API containing the requested object(s) in the `data` property
   - [TwitterAPIDataAndIncludes](./TwitterAPIDataAndIncludes):
     A response object from the Twitter API containing the requested object(s) in the `data` property, and expansions in the `includes` property
   - [TwitterAPIDataIncludesAndMeta](./TwitterAPIDataIncludesAndMeta):
@@ -70,6 +72,10 @@
     A single option in a Tweet poll
   - [RetweetResponse](./RetweetResponse):
     A Twitter API response object pertaining to Retweet requests
+  - [FilteredStreamRuleMeta](./FilteredStreamRuleMeta):
+    An object containing data relating to the creation and deletion of filtered stream rules
+  - [FilteredStreamRuleMeta.Summary](./FilteredStreamRuleMeta_Summary)
+  - [FilteredStreamRule](./FilteredStreamRule)
   - [Tweet](./Tweet)
   - [Tweet.Attachments](./Tweet_Attachments)
   - [Tweet.Entities](./Tweet_Entities)
@@ -178,6 +184,16 @@
     Allows you to get information about who has Retweeted a Tweet.
   - [searchRecentTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchRecentTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
     The recent search endpoint returns Tweets from the last seven days that match a search query.
+  - [searchAllTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchAllTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
+    This endpoint is only available to those users who have been approved for [Academic Research access](https://developer.twitter.com/en/docs/twitter-api/getting-started/about-twitter-api#v2-access-level).
+  - [volumeStream(fields:​expansions:​backfillMinutes:​)](./volumeStream\(fields_expansions_backfillMinutes_\)):
+    Streams about 1% of all Tweets in real-time.
+  - [filteredStream(fields:​expansions:​backfillMinutes:​)](./filteredStream\(fields_expansions_backfillMinutes_\)):
+    Streams Tweets in real-time based on a specific set of filter rules.
+  - [getFilteredStreamRules(ids:​)](./getFilteredStreamRules\(ids_\)):
+    Return a list of rules currently active on the streaming endpoint, either as a list or individually.
+  - [modifyFilteredStreamRules(add:​delete:​dryRun:​)](./modifyFilteredStreamRules\(add_delete_dryRun_\)):
+    Add or delete rules to your stream.
   - [getTweet(\_:​fields:​expansions:​)](./getTweet\(__fields_expansions_\)):
     Returns a variety of information about a single Tweet specified by the requested ID.
   - [getTweets(\_:​fields:​expansions:​)](./getTweets\(__fields_expansions_\)):
