@@ -1,5 +1,7 @@
 # Twift.Authentication
 
+A convenience class for acquiring user access token
+
 ``` swift
 public class Authentication: NSObject, ASWebAuthenticationPresentationContextProviding 
 ```

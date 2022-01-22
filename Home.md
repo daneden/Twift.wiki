@@ -1,8 +1,10 @@
 # Types
 
-  - [Twift.Authentication](./Twift_Authentication)
+  - [Twift.Authentication](./Twift_Authentication):
+    A convenience class for acquiring user access token
   - [Twift](./Twift)
-  - [Twift.AuthenticationType](./Twift_AuthenticationType)
+  - [Twift.AuthenticationType](./Twift_AuthenticationType):
+    The available authentication types for initializing new `Twift` client instances
   - [Twift.AuthenticationTypeRepresentation](./Twift_AuthenticationTypeRepresentation):
     A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
   - [TwiftError](./TwiftError):

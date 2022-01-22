@@ -14,12 +14,16 @@ public enum AuthenticationTypeRepresentation: String
 
 ### `userAccessTokens`
 
+A value representing `AuthenticationType.userAccessTokens(_, _)`
+
 ``` swift
-case userAccessTokens, appOnly
+case userAccessTokens
 ```
 
 ### `appOnly`
 
+A value representing `AuthenticationType.appOnly(_)`
+
 ``` swift
-case userAccessTokens, appOnly
+case appOnly
 ```
