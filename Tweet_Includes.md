@@ -1,5 +1,7 @@
 # Tweet.Includes
 
+A structure containing any requested expansions for this Tweet request
+
 ``` swift
 public struct Includes: Codable 
 ```

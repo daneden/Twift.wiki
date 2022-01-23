@@ -103,7 +103,8 @@
   - [Tweet.PublicMetrics](./Tweet_PublicMetrics):
     Tweet engagement metrics that are visible to everyone on Twitter
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
-  - [Tweet.Includes](./Tweet_Includes)
+  - [Tweet.Includes](./Tweet_Includes):
+    A structure containing any requested expansions for this Tweet request
   - [User](./User):
     The user object contains Twitter user account metadata describing the referenced user.
   - [User.Includes](./User_Includes):

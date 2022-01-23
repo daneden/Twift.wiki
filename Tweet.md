@@ -18,6 +18,8 @@ public typealias ID = String
 
 ### `Field`
 
+Additional fields that can be requested for this Tweet
+
 ``` swift
 public typealias Field = PartialKeyPath<Self>
 ```
