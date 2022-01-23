@@ -15,7 +15,7 @@ Equivalent to `GET /2/users/:id/liked_tweets`
 
 ## Parameters
 
-  - userId: User ID of the user to request liked Tweets for.
+  - userId: User ID of the user to request liked Tweets for. When set to `nil`, this method will try to use the currently-authenticated user's ID.
   - fields: Any additional fields to include on returned objects
   - expansions: Objects and their corresponding fields that should be expanded in the `includes` property
   - paginationToken: This parameter is used to move forwards or backwards through 'pages' of results, based on the value of the next\_token or previous\_token in the response.

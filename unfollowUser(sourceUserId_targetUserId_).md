@@ -14,7 +14,7 @@ The request succeeds with no action when the authenticated user sends a request 
 
 ## Parameters
 
-  - sourceUserId: The authenticated user ID who you would like to initiate the unfollow on behalf of.
+  - sourceUserId: The authenticated user ID who you would like to initiate the unfollow on behalf of. When set to `nil`, this method will try to use the currently-authenticated user's ID.
   - targetUserId: The user ID of the user that you would like the `sourceUserId` to unfollow.
 
 ## Returns
