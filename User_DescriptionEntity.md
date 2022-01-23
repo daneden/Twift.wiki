@@ -1,6 +1,6 @@
 # User.DescriptionEntity
 
-A structure containing entities found in a user's profile description
+Contains details about text that has a special meaning in the user's description
 
 ``` swift
 public struct DescriptionEntity: Codable 

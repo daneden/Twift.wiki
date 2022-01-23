@@ -1,5 +1,7 @@
 # User
 
+The user object contains Twitter user account metadata describing the referenced user.
+
 ``` swift
 public struct User: Codable, Identifiable 
 ```
@@ -17,6 +19,8 @@ public typealias ID = String
 ```
 
 ### `Field`
+
+Additional fields that can be requested for User objects
 
 ``` swift
 public typealias Field = PartialKeyPath<User>

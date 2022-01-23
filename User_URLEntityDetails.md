@@ -1,5 +1,7 @@
 # User.URLEntityDetails
 
+Contains details about text that has a special meaning in the user's description
+
 ``` swift
 public struct URLEntityDetails: EntityObject 
 ```

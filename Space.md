@@ -18,6 +18,12 @@ public struct Space: Codable, Identifiable
 public typealias ID = String
 ```
 
+### `Field`
+
+``` swift
+public typealias Field = PartialKeyPath<Self>
+```
+
 ## Properties
 
 ### `id`
@@ -129,7 +135,7 @@ public let title: String?
 A list of IDs of the topics selected by the creator of the Space.
 
 ``` swift
-public let topicIds: [String]?
+public let topicIds: [Topic.ID]?
 ```
 
 ### `updatedAt`

@@ -16,7 +16,9 @@
   - [GeoJSONType](./GeoJSONType)
   - [Poll.VotingStatus](./Poll_VotingStatus):
     The voting status for the associated poll
-  - [Space.Expansions](./Space_Expansions)
+  - [Space.Expansions](./Space_Expansions):
+    Available expansions for Spaces
+  - [Topic.Field](./Topic_Field)
   - [Tweet.ReplyAudience](./Tweet_ReplyAudience):
     The audience that can reply to an associated Tweet
   - [Tweet.ReferencedTweet.ReferenceType](./Tweet_ReferencedTweet_ReferenceType):
@@ -79,6 +81,8 @@
     A single option in a Tweet poll
   - [Space](./Space):
     Spaces allow expression and interaction via live audio conversations. The Space data dictionary contains relevant metadata about a Space; all the details are updated in real time.
+  - [Space.Includes](./Space_Includes)
+  - [Topic](./Topic)
   - [FilteredStreamRuleMeta](./FilteredStreamRuleMeta):
     An object containing data relating to the creation and deletion of filtered stream rules
   - [FilteredStreamRuleMeta.Summary](./FilteredStreamRuleMeta_Summary)
@@ -100,16 +104,20 @@
     Tweet engagement metrics that are visible to everyone on Twitter
   - [Tweet.ReferencedTweet](./Tweet_ReferencedTweet)
   - [Tweet.Includes](./Tweet_Includes)
-  - [User](./User)
-  - [User.Includes](./User_Includes)
+  - [User](./User):
+    The user object contains Twitter user account metadata describing the referenced user.
+  - [User.Includes](./User_Includes):
+    Additional objects that can be requested with Users by expanding the `pinnedTweetId` field
   - [User.UserProfileMetrics](./User_UserProfileMetrics):
     Public metrics relating to the user
   - [User.Entities](./User_Entities):
-    Entities in a user's URL or profile description
+    Contains details about text that has a special meaning in the user's description
   - [User.DescriptionEntity](./User_DescriptionEntity):
-    A structure containing entities found in a user's profile description
-  - [User.URLEntity](./User_URLEntity)
-  - [User.URLEntityDetails](./User_URLEntityDetails)
+    Contains details about text that has a special meaning in the user's description
+  - [User.URLEntity](./User_URLEntity):
+    Contains details about text that has a special meaning in the user's description
+  - [User.URLEntityDetails](./User_URLEntityDetails):
+    Contains details about text that has a special meaning in the user's description
   - [OAuthCredentials](./OAuthCredentials):
     A structure containing OAuth key and secret tokens
   - [TagEntity](./TagEntity):
@@ -191,6 +199,10 @@
     The recent search endpoint returns Tweets from the last seven days that match a search query.
   - [searchAllTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchAllTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
     This endpoint is only available to those users who have been approved for [Academic Research access](https://developer.twitter.com/en/docs/twitter-api/getting-started/about-twitter-api#v2-access-level).
+  - [getSpace(\_:​fields:​expansions:​)](./getSpace\(__fields_expansions_\)):
+    Returns a variety of information about a single Space specified by the requested ID.
+  - [getSpaces(\_:​fields:​expansions:​)](./getSpaces\(__fields_expansions_\)):
+    Returns details about multiple Spaces. Up to 100 comma-separated Spaces IDs can be looked up using this endpoint.
   - [volumeStream(fields:​expansions:​backfillMinutes:​)](./volumeStream\(fields_expansions_backfillMinutes_\)):
     Streams about 1% of all Tweets in real-time.
   - [filteredStream(fields:​expansions:​backfillMinutes:​)](./filteredStream\(fields_expansions_backfillMinutes_\)):
