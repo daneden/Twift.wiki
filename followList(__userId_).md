@@ -3,7 +3,7 @@
 Enables the authenticated user to follow a List.
 
 ``` swift
-public func followList(_ listId: List.ID, userId: User.ID)
+public func followList(_ listId: List.ID, userId: User.ID? = nil)
 ```
 
 ## Parameters

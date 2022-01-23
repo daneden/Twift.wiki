@@ -4,8 +4,8 @@ Streams Tweets in real-time based on a specific set of filter rules.
 
 ``` swift
 public func filteredStream(fields: Set<Tweet.Field> = [],
-                      expansions: [Tweet.Expansions] = [],
-                      backfillMinutes: Int? = nil
+                             expansions: [Tweet.Expansions] = [],
+                             backfillMinutes: Int? = nil
   )
 ```
 

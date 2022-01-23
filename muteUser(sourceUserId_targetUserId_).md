@@ -3,7 +3,7 @@
 Causes the source user to mute the target user. The source user ID must match the currently authenticated user ID.
 
 ``` swift
-public func muteUser(sourceUserId: User.ID, targetUserId: User.ID)
+public func muteUser(sourceUserId: User.ID? = nil, targetUserId: User.ID)
 ```
 
 Equivalent to `POST /2/users/:id/muting`

@@ -3,7 +3,7 @@
 Enables the authenticated user to unpin a List.
 
 ``` swift
-public func unpinList(_ listId: List.ID, userId: User.ID)
+public func unpinList(_ listId: List.ID, userId: User.ID? = nil)
 ```
 
 Equivalent to `DELETE /2/users/:user_id/pinned_lists/:list_id`

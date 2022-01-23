@@ -3,7 +3,7 @@
 Allows a user ID to unfollow another user.
 
 ``` swift
-public func unfollowUser(sourceUserId: User.ID,
+public func unfollowUser(sourceUserId: User.ID? = nil,
                            targetUserId: User.ID
   )
 ```

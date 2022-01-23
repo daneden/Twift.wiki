@@ -4,7 +4,7 @@ Allows a user ID to follow another user.
 
 ``` swift
 public func followUser(
-    sourceUserId: User.ID,
+    sourceUserId: User.ID? = nil,
     targetUserId: User.ID
   )
 ```

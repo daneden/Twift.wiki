@@ -3,7 +3,7 @@
 Returns Tweets composed by a single user, specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, the most recent 3,200 Tweets can be retrieved.
 
 ``` swift
-public func userTimeline(_ userId: User.ID,
+public func userTimeline(_ userId: User.ID? = nil,
                            startTime: Date? = nil,
                            endTime: Date? = nil,
                            exclude: [TweetExclusion]? = nil,

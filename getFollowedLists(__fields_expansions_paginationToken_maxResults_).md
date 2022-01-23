@@ -3,7 +3,7 @@
 Returns all Lists a specified user follows.
 
 ``` swift
-public func getFollowedLists(_ userId: User.ID,
+public func getFollowedLists(_ userId: User.ID? = nil,
                                fields: Set<List.Field> = [],
                                expansions: [List.Expansions],
                                paginationToken: String? = nil,

@@ -3,7 +3,7 @@
 Returns a list of users who are muted by the specified user ID.
 
 ``` swift
-public func getMutedUsers(for userId: User.ID,
+public func getMutedUsers(for userId: User.ID? = nil,
                             fields: Set<User.Field> = [],
                             expansions: [User.Expansions] = [],
                             paginationToken: String? = nil,

@@ -3,7 +3,7 @@
 Returns Tweets mentioning a single user specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, up to the most recent 800 Tweets can be retrieved.
 
 ``` swift
-public func userMentions(_ userId: User.ID,
+public func userMentions(_ userId: User.ID? = nil,
                            fields: Set<Tweet.Field> = [],
                            expansions: [Tweet.Expansions] = [],
                            startTime: Date? = nil,

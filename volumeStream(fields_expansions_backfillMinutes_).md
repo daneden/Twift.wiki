@@ -4,8 +4,8 @@ Streams about 1% of all Tweets in real-time.
 
 ``` swift
 public func volumeStream(fields: Set<Tweet.Field> = [],
-                    expansions: [Tweet.Expansions] = [],
-                    backfillMinutes: Int? = nil
+                           expansions: [Tweet.Expansions] = [],
+                           backfillMinutes: Int? = nil
   )
 ```
 

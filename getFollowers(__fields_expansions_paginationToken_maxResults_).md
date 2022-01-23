@@ -3,7 +3,7 @@
 Returns a list of users who are followers of the specified user ID.
 
 ``` swift
-public func getFollowers(_ userId: User.ID,
+public func getFollowers(_ userId: User.ID? = nil,
                            fields: Set<User.Field> = [],
                            expansions: [User.Expansions] = [],
                            paginationToken: String? = nil,

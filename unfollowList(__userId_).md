@@ -3,7 +3,7 @@
 Enables the authenticated user to unfollow a List.
 
 ``` swift
-public func unfollowList(_ listId: List.ID, userId: User.ID)
+public func unfollowList(_ listId: List.ID, userId: User.ID? = nil)
 ```
 
 ## Parameters

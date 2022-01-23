@@ -3,7 +3,7 @@
 Causes the user ID to Like the target Tweet.
 
 ``` swift
-public func likeTweet(_ tweetId: Tweet.ID, userId: User.ID)
+public func likeTweet(_ tweetId: Tweet.ID, userId: User.ID? = nil)
 ```
 
 Equivalent to `POST /2/users/:user_id/likes`
