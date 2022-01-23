@@ -59,6 +59,14 @@
     A response object containing information relating to a mute status.
   - [RetweetResponse](./RetweetResponse):
     A Twitter API response object pertaining to Retweet requests
+  - [PostTweetResponse](./PostTweetResponse)
+  - [MutableTweet](./MutableTweet):
+    A mutable Tweet object for creating new Tweets via the `postTweet` method
+  - [MutableTweet.Reply](./MutableTweet_Reply)
+  - [MutableMedia](./MutableMedia):
+    A mutable Media object for posting media with `MutableTweet`
+  - [MutablePoll](./MutablePoll):
+    A mutable Poll object for posting polls with `MutableTweet`
   - [DeleteResponse](./DeleteResponse):
     A response object pertaining to requests that delete objects
   - [HiddenResponse](./HiddenResponse):
@@ -231,6 +239,8 @@
     Returns Tweets mentioning a single user specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, up to the most recent 800 Tweets can be retrieved.
   - [deleteTweet(\_:​)](./deleteTweet\(__\)):
     Allows a user or authenticated user ID to delete a Tweet.
+  - [postTweet(\_:​)](./postTweet\(__\)):
+    Creates a Tweet on behalf of an authenticated user.
   - [hideReply(\_:​)](./hideReply\(__\)):
     Hides a reply to a Tweet.
   - [unhideReply(\_:​)](./unhideReply\(__\)):
