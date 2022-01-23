@@ -9,6 +9,7 @@
     A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
+  - [SearchSpacesState](./SearchSpacesState)
   - [TweetExclusion](./TweetExclusion)
   - [List.Expansions](./List_Expansions)
   - [MediaType](./MediaType)
@@ -204,6 +205,14 @@
     Returns a variety of information about a single Space specified by the requested ID.
   - [getSpaces(\_:​fields:​expansions:​)](./getSpaces\(__fields_expansions_\)):
     Returns details about multiple Spaces. Up to 100 comma-separated Spaces IDs can be looked up using this endpoint.
+  - [searchSpaces(query:​fields:​expansions:​state:​)](./searchSpaces\(query_fields_expansions_state_\)):
+    Return live or scheduled Spaces matching your specified search terms. This endpoint performs a keyword search, meaning that it will return Spaces that are an exact case-insensitive match of the specified search term. The search term will match the original title of the Space.
+  - [getSpaceBuyers(\_:​fields:​expansions:​)](./getSpaceBuyers\(__fields_expansions_\)):
+    Returns a list of user who purchased a ticket to the requested Space. You must authenticate the request using the access token of the creator of the requested Space.
+  - [getSpaceTweets(\_:​fields:​expansions:​)](./getSpaceTweets\(__fields_expansions_\)):
+    Returns Tweets shared in the requested Spaces.
+  - [getSpacesByCreatorIds(\_:​fields:​expansions:​)](./getSpacesByCreatorIds\(__fields_expansions_\)):
+    Returns live or scheduled Spaces created by the specified user IDs. Up to 100 comma-separated IDs can be looked up using this endpoint.
   - [volumeStream(fields:​expansions:​backfillMinutes:​)](./volumeStream\(fields_expansions_backfillMinutes_\)):
     Streams about 1% of all Tweets in real-time.
   - [filteredStream(fields:​expansions:​backfillMinutes:​)](./filteredStream\(fields_expansions_backfillMinutes_\)):
