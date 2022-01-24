@@ -16,6 +16,12 @@ public enum MimeType: String
 case jpeg = "image/jpeg"
 ```
 
+### `png`
+
+``` swift
+case png = "image/png"
+```
+
 ### `gif`
 
 ``` swift
