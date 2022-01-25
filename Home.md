@@ -193,7 +193,10 @@
     Enables the authenticated user to unpin a List.
   - [getPinnedLists(\_:​fields:​expansions:​)](./getPinnedLists\(__fields_expansions_\)):
     Returns all Lists a specified user has pinned.
-  - [upload(mediaData:​mimeType:​)](./upload\(mediaData_mimeType_\))
+  - [upload(mediaData:​mimeType:​)](./upload\(mediaData_mimeType_\)):
+    Uploads media data and returns an ID string that can be used to attach media to Tweets
+  - [addAltText(to:​text:​)](./addAltText\(to_text_\)):
+    Allows the user to provide additional information about the uploaded `mediaId`. This feature is currently only supported for images and GIFs.
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):

@@ -89,6 +89,7 @@
 <details>
 <summary>Global Functions</summary>
 
+  - [addAltText(to:text:)](./addAltText\(to_text_\))
   - [addListMember(\_:to:)](./addListMember\(__to_\))
   - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))
   - [deleteList(\_:)](./deleteList\(__\))
