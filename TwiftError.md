@@ -30,7 +30,7 @@ case OAuthTokenError
 
 ### `UnknownError`
 
-This error is thrown onyl when no other error type adequately matches the encountered problem.
+This error is thrown only when no other error type adequately matches the encountered problem.
 
 ``` swift
 case UnknownError

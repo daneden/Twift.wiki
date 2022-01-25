@@ -54,7 +54,8 @@
     A response object containing information relating to a list membership request.
   - [PinnedResponse](./PinnedResponse):
     A response object containing information relating to a pinned list request.
-  - [MediaFinalizeResponse](./MediaFinalizeResponse)
+  - [MediaUploadResponse](./MediaUploadResponse)
+  - [MediaUploadResponse.MediaProcessingInfo](./MediaUploadResponse_MediaProcessingInfo)
   - [MuteResponse](./MuteResponse):
     A response object containing information relating to a mute status.
   - [RetweetResponse](./RetweetResponse):
@@ -192,7 +193,7 @@
     Enables the authenticated user to unpin a List.
   - [getPinnedLists(\_:​fields:​expansions:​)](./getPinnedLists\(__fields_expansions_\)):
     Returns all Lists a specified user has pinned.
-  - [upload(imageData:​mimeType:​)](./upload\(imageData_mimeType_\))
+  - [upload(mediaData:​mimeType:​)](./upload\(mediaData_mimeType_\))
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
