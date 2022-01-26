@@ -20,6 +20,8 @@ public typealias ID = String
 
 ### `Field`
 
+Additional fields that can be requested on the `List` object
+
 ``` swift
 public typealias Field = PartialKeyPath<Self>
 ```

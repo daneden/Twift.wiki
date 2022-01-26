@@ -1,5 +1,7 @@
 # Media.MimeType
 
+Valid mime types for media that can be uploaded and attached to a Tweet
+
 ``` swift
 public enum MimeType: String 
 ```

@@ -12,9 +12,11 @@
   - [MediaUploadResponse.MediaProcessingInfo.State](./MediaUploadResponse_MediaProcessingInfo_State)
   - [SearchSpacesState](./SearchSpacesState)
   - [TweetExclusion](./TweetExclusion)
-  - [List.Expansions](./List_Expansions)
+  - [List.Expansions](./List_Expansions):
+    Fields that can be expanded on the `List` type
   - [MediaType](./MediaType)
-  - [Media.MimeType](./Media_MimeType)
+  - [Media.MimeType](./Media_MimeType):
+    Valid mime types for media that can be uploaded and attached to a Tweet
   - [GeoJSONType](./GeoJSONType)
   - [Poll.VotingStatus](./Poll_VotingStatus):
     The voting status for the associated poll
@@ -81,7 +83,8 @@
     A response object pertaining to requests for hiding/unhiding Tweets
   - [List](./List):
     The list object contains Twitter Lists metadata describing the referenced List. The List object is the primary object returned in the List lookup endpoint.
-  - [List.Includes](./List_Includes)
+  - [List.Includes](./List_Includes):
+    Expanded objects included alongside the `List`
   - [Media](./Media):
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
