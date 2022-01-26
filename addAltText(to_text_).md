@@ -1,6 +1,6 @@
 # addAltText(to:text:)
 
-Allows the user to provide additional information about the uploaded `mediaId`. This feature is currently only supported for images and GIFs.
+Allows the user to provide alt text for the `mediaId`. This feature is currently only supported for images and GIFs.
 
 ``` swift
 public func addAltText(to mediaId: Media.ID, text: String)

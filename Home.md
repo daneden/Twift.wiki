@@ -55,9 +55,12 @@
     A response object containing information relating to a list membership request.
   - [PinnedResponse](./PinnedResponse):
     A response object containing information relating to a pinned list request.
-  - [MediaUploadResponse](./MediaUploadResponse)
-  - [MediaUploadResponse.MediaProcessingInfo](./MediaUploadResponse_MediaProcessingInfo)
-  - [MediaUploadResponse.MediaProcessingInfo.ProcessingError](./MediaUploadResponse_MediaProcessingInfo_ProcessingError)
+  - [MediaUploadResponse](./MediaUploadResponse):
+    A response object containing information about the uploaded media
+  - [MediaUploadResponse.MediaProcessingInfo](./MediaUploadResponse_MediaProcessingInfo):
+    An object containing information about the media's processing status.
+  - [MediaUploadResponse.MediaProcessingInfo.ProcessingError](./MediaUploadResponse_MediaProcessingInfo_ProcessingError):
+    An error associated with media processing
   - [MuteResponse](./MuteResponse):
     A response object containing information relating to a mute status.
   - [RetweetResponse](./RetweetResponse):
@@ -198,8 +201,9 @@
   - [upload(mediaData:​mimeType:​)](./upload\(mediaData_mimeType_\)):
     Uploads media data and returns an ID string that can be used to attach media to Tweets
   - [addAltText(to:​text:​)](./addAltText\(to_text_\)):
-    Allows the user to provide additional information about the uploaded `mediaId`. This feature is currently only supported for images and GIFs.
-  - [checkMediaUploadSuccessful(\_:​)](./checkMediaUploadSuccessful\(__\))
+    Allows the user to provide alt text for the `mediaId`. This feature is currently only supported for images and GIFs.
+  - [checkMediaUploadSuccessful(\_:​)](./checkMediaUploadSuccessful\(__\)):
+    Checks to see whether the `mediaId` has finished processing successfully. This method will wait for the `GET /1.1/media/upload.json?command=STATUS` endpoint to return either `succeeded` or `failed`; for large videos, this may take some time.
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):
