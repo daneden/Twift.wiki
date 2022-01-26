@@ -9,6 +9,7 @@
     A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
+  - [MediaUploadResponse.MediaProcessingInfo.State](./MediaUploadResponse_MediaProcessingInfo_State)
   - [SearchSpacesState](./SearchSpacesState)
   - [TweetExclusion](./TweetExclusion)
   - [List.Expansions](./List_Expansions)
@@ -56,6 +57,7 @@
     A response object containing information relating to a pinned list request.
   - [MediaUploadResponse](./MediaUploadResponse)
   - [MediaUploadResponse.MediaProcessingInfo](./MediaUploadResponse_MediaProcessingInfo)
+  - [MediaUploadResponse.MediaProcessingInfo.ProcessingError](./MediaUploadResponse_MediaProcessingInfo_ProcessingError)
   - [MuteResponse](./MuteResponse):
     A response object containing information relating to a mute status.
   - [RetweetResponse](./RetweetResponse):
@@ -197,6 +199,7 @@
     Uploads media data and returns an ID string that can be used to attach media to Tweets
   - [addAltText(to:​text:​)](./addAltText\(to_text_\)):
     Allows the user to provide additional information about the uploaded `mediaId`. This feature is currently only supported for images and GIFs.
+  - [checkMediaUploadSuccessful(\_:​)](./checkMediaUploadSuccessful\(__\))
   - [getMutedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getMutedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are muted by the specified user ID.
   - [muteUser(sourceUserId:​targetUserId:​)](./muteUser\(sourceUserId_targetUserId_\)):

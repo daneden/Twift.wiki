@@ -25,13 +25,13 @@ public let mediaIdString: String
 ### `size`
 
 ``` swift
-public let size: Int
+public let size: Int?
 ```
 
 ### `expiresAfterSecs`
 
 ``` swift
-public let expiresAfterSecs: Int
+public let expiresAfterSecs: Int?
 ```
 
 ### `processingInfo`
