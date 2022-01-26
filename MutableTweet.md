@@ -59,7 +59,7 @@ public var quoteTweetId: Tweet.ID?
 
 ### `reply`
 
-An object that contains information of the Tweet being replied to.
+Information about the Tweet this Tweet is replying to
 
 ``` swift
 public var reply: Reply?

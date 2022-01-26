@@ -65,10 +65,12 @@
     A response object containing information relating to a mute status.
   - [RetweetResponse](./RetweetResponse):
     A Twitter API response object pertaining to Retweet requests
-  - [PostTweetResponse](./PostTweetResponse)
+  - [PostTweetResponse](./PostTweetResponse):
+    A response object containing the newly-posted Tweet's ID and text content
   - [MutableTweet](./MutableTweet):
     A mutable Tweet object for creating new Tweets via the `postTweet` method
-  - [MutableTweet.Reply](./MutableTweet_Reply)
+  - [MutableTweet.Reply](./MutableTweet_Reply):
+    An object describing how to form a reply to a Tweet
   - [MutableMedia](./MutableMedia):
     A mutable Media object for posting media with `MutableTweet`
   - [MutablePoll](./MutablePoll):

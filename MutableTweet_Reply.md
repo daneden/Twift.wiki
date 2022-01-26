@@ -1,5 +1,7 @@
 # MutableTweet.Reply
 
+An object describing how to form a reply to a Tweet
+
 ``` swift
 public struct Reply: Codable 
 ```
@@ -20,11 +22,15 @@ public init(inReplyToTweetId: Tweet.ID, excludeReplyUserIds: [User.ID]? = nil)
 
 ### `excludeReplyUserIds`
 
+An array of User IDs to exclude from the replying Tweet
+
 ``` swift
 public var excludeReplyUserIds: [User.ID]?
 ```
 
 ### `inReplyToTweetId`
+
+The ID of the Tweet that this Tweet is replying to
 
 ``` swift
 public var inReplyToTweetId: Tweet.ID
