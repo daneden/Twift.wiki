@@ -132,6 +132,22 @@ The URL to the profile image for this user, as shown on the user's profile.
 public let profileImageUrl: URL?
 ```
 
+### `profileImageUrlLarger`
+
+A URL to larger version of the user's profile image
+
+``` swift
+public var profileImageUrlLarger: URL? 
+```
+
+### `profileImageUrlOriginal`
+
+A URL to the original, unmodified version of the user's profile image. This image may be very large.
+
+``` swift
+public var profileImageUrlOriginal: URL? 
+```
+
 ### `publicMetrics`
 
 Contains details about activity for this user.
