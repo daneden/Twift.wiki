@@ -3,7 +3,8 @@
 Creates a Tweet on behalf of an authenticated user.
 
 ``` swift
-public func postTweet(_ tweet: MutableTweet)
+@discardableResult
+  public func postTweet(_ tweet: MutableTweet)
 ```
 
 ## Parameters
