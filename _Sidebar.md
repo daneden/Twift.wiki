@@ -147,7 +147,7 @@
   - [unmuteUser(sourceUserId:targetUserId:)](./unmuteUser\(sourceUserId_targetUserId_\))
   - [unpinList(\_:userId:)](./unpinList\(__userId_\))
   - [unretweet(\_:userId:)](./unretweet\(__userId_\))
-  - [upload(mediaData:mimeType:)](./upload\(mediaData_mimeType_\))
+  - [upload(mediaData:mimeType:progress:)](./upload\(mediaData_mimeType_progress_\))
   - [userMentions(\_:fields:expansions:startTime:endTime:exclude:sinceId:untilId:paginationToken:maxResults:)](./userMentions\(__fields_expansions_startTime_endTime_exclude_sinceId_untilId_paginationToken_maxResults_\))
   - [userTimeline(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
   - [volumeStream(fields:expansions:backfillMinutes:)](./volumeStream\(fields_expansions_backfillMinutes_\))
