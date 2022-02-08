@@ -19,7 +19,6 @@
   - [ListMembershipResponse](./ListMembershipResponse)
   - [Media](./Media)
   - [Media.Metrics](./Media.Metrics)
-  - [Media.MimeType](./Media.MimeType)
   - [Media.PublicMetrics](./Media.PublicMetrics)
   - [MediaType](./MediaType)
   - [MediaUploadResponse](./MediaUploadResponse)

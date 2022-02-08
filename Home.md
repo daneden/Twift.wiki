@@ -15,8 +15,6 @@
   - [List.Expansions](./List_Expansions):
     Fields that can be expanded on the `List` type
   - [MediaType](./MediaType)
-  - [Media.MimeType](./Media_MimeType):
-    Valid mime types for media that can be uploaded and attached to a Tweet
   - [GeoJSONType](./GeoJSONType)
   - [Poll.VotingStatus](./Poll_VotingStatus):
     The voting status for the associated poll

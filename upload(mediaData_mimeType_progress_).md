@@ -3,7 +3,7 @@
 Uploads media data and returns an ID string that can be used to attach media to Tweets
 
 ``` swift
-public func upload(mediaData: Data, mimeType: Media.MimeType, progress: UnsafeMutablePointer<Progress>? = nil)
+public func upload(mediaData: Data, mimeType: String, progress: UnsafeMutablePointer<Progress>? = nil)
 ```
 
 ## Parameters
