@@ -9,6 +9,7 @@
     A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
+  - [MediaCategory](./MediaCategory)
   - [MediaUploadResponse.MediaProcessingInfo.State](./MediaUploadResponse_MediaProcessingInfo_State)
   - [SearchSpacesState](./SearchSpacesState)
   - [TweetExclusion](./TweetExclusion)
@@ -201,7 +202,7 @@
     Enables the authenticated user to unpin a List.
   - [getPinnedLists(\_:​fields:​expansions:​)](./getPinnedLists\(__fields_expansions_\)):
     Returns all Lists a specified user has pinned.
-  - [upload(mediaData:​mimeType:​progress:​)](./upload\(mediaData_mimeType_progress_\)):
+  - [upload(mediaData:​mimeType:​category:​progress:​)](./upload\(mediaData_mimeType_category_progress_\)):
     Uploads media data and returns an ID string that can be used to attach media to Tweets
   - [addAltText(to:​text:​)](./addAltText\(to_text_\)):
     Allows the user to provide alt text for the `mediaId`. This feature is currently only supported for images and GIFs.
