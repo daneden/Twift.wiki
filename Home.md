@@ -168,7 +168,7 @@
     Causes the user ID to Like the target Tweet.
   - [unlikeTweet(\_:​userId:​)](./unlikeTweet\(__userId_\)):
     Causes the user ID to unlike the target Tweet.
-  - [getLikingUsers(for:​fields:​expansions:​)](./getLikingUsers\(for_fields_expansions_\)):
+  - [getLikingUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getLikingUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Allows you to get information about a Tweet’s liking users.
   - [getLikedTweets(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getLikedTweets\(for_fields_expansions_paginationToken_maxResults_\)):
     Allows you to get information about a user’s liked Tweets.
@@ -218,7 +218,7 @@
     Causes the user ID to Retweet the target Tweet
   - [unretweet(\_:​userId:​)](./unretweet\(__userId_\)):
     Causes the user ID to remove the Retweet of a Tweet
-  - [retweets(for:​fields:​expansions:​)](./retweets\(for_fields_expansions_\)):
+  - [retweets(for:​fields:​expansions:​paginationToken:​maxResults:​)](./retweets\(for_fields_expansions_paginationToken_maxResults_\)):
     Allows you to get information about who has Retweeted a Tweet.
   - [searchRecentTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchRecentTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
     The recent search endpoint returns Tweets from the last seven days that match a search query.
