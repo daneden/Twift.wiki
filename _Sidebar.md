@@ -134,6 +134,7 @@
   - [muteUser(sourceUserId:targetUserId:)](./muteUser\(sourceUserId_targetUserId_\))
   - [pinList(\_:userId:)](./pinList\(__userId_\))
   - [postTweet(\_:)](./postTweet\(__\))
+  - [quoteTweets(for:fields:expansions:paginationToken:maxResults:)](./quoteTweets\(for_fields_expansions_paginationToken_maxResults_\))
   - [retweet(\_:userId:)](./retweet\(__userId_\))
   - [retweets(for:fields:expansions:paginationToken:maxResults:)](./retweets\(for_fields_expansions_paginationToken_maxResults_\))
   - [searchAllTweets(query:fields:expansions:endTime:startTime:maxResults:nextToken:sinceId:untilId:)](./searchAllTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\))

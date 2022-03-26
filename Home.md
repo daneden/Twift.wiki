@@ -220,6 +220,8 @@
     Causes the user ID to remove the Retweet of a Tweet
   - [retweets(for:​fields:​expansions:​paginationToken:​maxResults:​)](./retweets\(for_fields_expansions_paginationToken_maxResults_\)):
     Allows you to get information about who has Retweeted a Tweet.
+  - [quoteTweets(for:​fields:​expansions:​paginationToken:​maxResults:​)](./quoteTweets\(for_fields_expansions_paginationToken_maxResults_\)):
+    Returns Quote Tweets for a Tweet specified by the requested Tweet ID.
   - [searchRecentTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchRecentTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
     The recent search endpoint returns Tweets from the last seven days that match a search query.
   - [searchAllTweets(query:​fields:​expansions:​endTime:​startTime:​maxResults:​nextToken:​sinceId:​untilId:​)](./searchAllTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\)):
