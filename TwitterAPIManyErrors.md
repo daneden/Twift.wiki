@@ -3,12 +3,12 @@
 An array of errors returned from the Twitter API
 
 ``` swift
-public struct TwitterAPIManyErrors: Codable, LocalizedError, Hashable 
+public struct TwitterAPIManyErrors: Codable, Error, Hashable 
 ```
 
 ## Inheritance
 
-`Codable`, `Hashable`, `LocalizedError`
+`Codable`, `Error`, `Hashable`
 
 ## Properties
 

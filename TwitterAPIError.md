@@ -3,7 +3,7 @@
 An error returned from the Twitter API
 
 ``` swift
-public struct TwitterAPIError: Codable, LocalizedError, Hashable 
+public struct TwitterAPIError: Codable, Hashable 
 ```
 
 ## Inheritance
@@ -52,10 +52,10 @@ The resource type for the resource (if any) where the error originated
 public let resourceType: String?
 ```
 
-### `localizedDescription`
+### `errorDescription`
 
 The human-readable description for the error
 
 ``` swift
-public var localizedDescription: String 
+public var errorDescription: String? 
 ```

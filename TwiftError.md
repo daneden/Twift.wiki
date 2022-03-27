@@ -8,7 +8,7 @@ public enum TwiftError: Error
 
 ## Inheritance
 
-`Error`
+`Error`, `LocalizedError`
 
 ## Enumeration Cases
 
@@ -54,10 +54,10 @@ case MissingUserID
 
 ## Properties
 
-### `description`
+### `errorDescription`
 
 The human-readable description for the error
 
 ``` swift
-public var description: String 
+public var errorDescription: String? 
 ```
