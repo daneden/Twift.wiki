@@ -20,12 +20,12 @@ Everyone on Twitter can reply to the associated Tweet
 case everyone
 ```
 
-### `followers`
+### `following`
 
 Only users who follow the Tweet author can reply
 
 ``` swift
-case followers
+case following
 ```
 
 ### `mentionedUsers`
