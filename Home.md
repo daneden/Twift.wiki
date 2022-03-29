@@ -56,6 +56,8 @@
     A response object containing information relating to a list membership request.
   - [PinnedResponse](./PinnedResponse):
     A response object containing information relating to a pinned list request.
+  - [CreatedListResponse](./CreatedListResponse):
+    A response object pertaining to list created
   - [MediaUploadResponse](./MediaUploadResponse):
     A response object containing information about the uploaded media
   - [MediaUploadResponse.MediaProcessingInfo](./MediaUploadResponse_MediaProcessingInfo):
@@ -180,6 +182,8 @@
     Returns all Lists owned by the specified user.
   - [deleteList(\_:​)](./deleteList\(__\)):
     Enables the authenticated user to delete a List that they own.
+  - [createList(name:​description:​isPrivate:​)](./createList\(name_description_isPrivate_\)):
+    Enables the authenticated user to create a new List.
   - [getListMemberships(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getListMemberships\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns all Lists a specified user is a member of.
   - [getListMembers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getListMembers\(for_fields_expansions_paginationToken_maxResults_\)):

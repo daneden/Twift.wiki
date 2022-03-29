@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [BlockResponse](./BlockResponse)
+  - [CreatedListResponse](./CreatedListResponse)
   - [DeleteResponse](./DeleteResponse)
   - [FilteredStreamRule](./FilteredStreamRule)
   - [FilteredStreamRuleMeta](./FilteredStreamRuleMeta)
@@ -95,6 +96,7 @@
   - [addListMember(\_:to:)](./addListMember\(__to_\))
   - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))
   - [checkMediaUploadSuccessful(\_:)](./checkMediaUploadSuccessful\(__\))
+  - [createList(name:description:isPrivate:)](./createList\(name_description_isPrivate_\))
   - [deleteList(\_:)](./deleteList\(__\))
   - [deleteListMember(\_:from:)](./deleteListMember\(__from_\))
   - [deleteTweet(\_:)](./deleteTweet\(__\))
