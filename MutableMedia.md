@@ -25,7 +25,7 @@ public init(mediaIds: [Media.ID], taggedUserIds: [User.ID]? = nil)
 A list of Media IDs being attached to the Tweet.
 
 ``` swift
-public var mediaIds: [Media.ID]
+public var mediaIds: [Media.ID]?
 ```
 
 ### `taggedUserIds`

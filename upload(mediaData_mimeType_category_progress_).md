@@ -3,8 +3,11 @@
 Uploads media data and returns an ID string that can be used to attach media to Tweets
 
 ``` swift
-public func upload(mediaData: Data, mimeType: String, category: MediaCategory, progress: UnsafeMutablePointer<Progress>? = nil)
+@available(*, deprecated, message: "Media methods currently depend on OAuth 1.0a authentication, which will be deprecated in a future version of Twift. These media methods may be removed or replaced in the future.")
+  public func upload(mediaData: Data, mimeType: String, category: MediaCategory, progress: UnsafeMutablePointer<Progress>? = nil)
 ```
+
+> 
 
 ## Parameters
 

@@ -17,7 +17,7 @@ public struct Geo: Codable
 The location's coordinates
 
 ``` swift
-public let coordinates: Coordinates
+public let coordinates: Coordinates?
 ```
 
 ### `placeId`

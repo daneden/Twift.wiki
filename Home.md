@@ -2,11 +2,12 @@
 
   - [Twift.Authentication](./Twift_Authentication):
     A convenience class for acquiring user access token
-  - [Twift](./Twift)
   - [Twift.AuthenticationType](./Twift_AuthenticationType):
     The available authentication types for initializing new `Twift` client instances
   - [Twift.AuthenticationTypeRepresentation](./Twift_AuthenticationTypeRepresentation):
     A convenience enum for representing `AuthenticationType` without associated values in auth-related errors
+  - [OAuth2Scope](./OAuth2Scope):
+    The available access scopes for Twitter's OAuth 2.0 user authentication.
   - [TwiftError](./TwiftError):
     The error types relating to Twift instances and methods.
   - [MediaCategory](./MediaCategory)
@@ -42,6 +43,8 @@
     A response object from the Twitter API containing the requested object(s) in the `data` property,  expansions in the `includes` property, and additional information (such as pagination tokens) in the `meta` property
   - [Meta](./Meta):
     An object containing pagination information for paginated requests
+  - [OAuth2User](./OAuth2User):
+    An OAuth 2.0 user authentication object
   - [BlockResponse](./BlockResponse):
     A response object containing information relating to a block status.
   - [TwitterAPIError](./TwitterAPIError):
@@ -152,6 +155,8 @@
 
 # Global Functions
 
+  - [authenticateUser(clientId:​redirectUri:​scope:​presentationContextProvider:​)](./authenticateUser\(clientId_redirectUri_scope_presentationContextProvider_\)):
+    Authenticates the user using Twitter's OAuth 2.0 PKCE flow.
   - [getBlockedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are blocked by the specified user ID.
   - [blockUser(sourceUserId:​targetUserId:​)](./blockUser\(sourceUserId_targetUserId_\)):
@@ -276,3 +281,14 @@
     Returns a variety of information about one or more users specified by the requested IDs.
   - [getUsersBy(usernames:​fields:​expansions:​)](./getUsersBy\(usernames_fields_expansions_\)):
     Returns a variety of information about one or more users specified by the requested usernames (handles).
+  - [refreshOAuth2AccessToken(onlyIfExpired:​)](./refreshOAuth2AccessToken\(onlyIfExpired_\)):
+    Refreshes the OAuth 2.0 token, optionally forcing a refresh even if the token is still valid
+
+# Global Variables
+
+  - [authenticationType](./authenticationType):
+    The type of authentication access for this Twift instance
+
+# Extensions
+
+  - [Twift](./Twift)

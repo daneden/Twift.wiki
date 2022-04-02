@@ -17,7 +17,16 @@ public enum AuthenticationTypeRepresentation: String
 A value representing `AuthenticationType.userAccessTokens(_, _)`
 
 ``` swift
-case userAccessTokens
+@available(*, deprecated, message: "OAuth 1.0a authentication will be removed in a future stable version of Twift. Use the `AuthenticationType.oauth2UserContext` instead.")
+    case userAccessTokens
+```
+
+### `oauth2UserAuth`
+
+A value representing `AuthenticationType.oauth2UserContext(_)`
+
+``` swift
+case oauth2UserAuth
 ```
 
 ### `appOnly`

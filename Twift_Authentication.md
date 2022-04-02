@@ -17,7 +17,8 @@ public class Authentication: NSObject, ASWebAuthenticationPresentationContextPro
 Request user credentials by presenting Twitter's web-based authentication flow
 
 ``` swift
-public func requestUserCredentials(
+@available(*, deprecated, message: "OAuth 1.0a authentication will be removed in a future stable version of Twift. Use the `Authentication.authenticateUser` method for OAuth 2.0 authentication instead.")
+    public func requestUserCredentials(
       clientCredentials: OAuthCredentials,
       callbackURL: URL,
       presentationContextProvider: ASWebAuthenticationPresentationContextProviding? = nil,

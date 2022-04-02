@@ -35,6 +35,8 @@
   - [MutableTweet](./MutableTweet)
   - [MutableTweet.Reply](./MutableTweet.Reply)
   - [MuteResponse](./MuteResponse)
+  - [OAuth2Scope](./OAuth2Scope)
+  - [OAuth2User](./OAuth2User)
   - [OAuthCredentials](./OAuthCredentials)
   - [PinnedResponse](./PinnedResponse)
   - [Place](./Place)
@@ -65,7 +67,6 @@
   - [Tweet.ReplyAudience](./Tweet.ReplyAudience)
   - [Tweet.URLEntity](./Tweet.URLEntity)
   - [TweetExclusion](./TweetExclusion)
-  - [Twift](./Twift)
   - [Twift.Authentication](./Twift.Authentication)
   - [Twift.AuthenticationType](./Twift.AuthenticationType)
   - [Twift.AuthenticationTypeRepresentation](./Twift.AuthenticationTypeRepresentation)
@@ -90,10 +91,18 @@
 </details>
 
 <details>
+<summary>Global Variables</summary>
+
+  - [authenticationType](./authenticationType)
+
+</details>
+
+<details>
 <summary>Global Functions</summary>
 
   - [addAltText(to:text:)](./addAltText\(to_text_\))
   - [addListMember(\_:to:)](./addListMember\(__to_\))
+  - [authenticateUser(clientId:redirectUri:scope:presentationContextProvider:)](./authenticateUser\(clientId_redirectUri_scope_presentationContextProvider_\))
   - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))
   - [checkMediaUploadSuccessful(\_:)](./checkMediaUploadSuccessful\(__\))
   - [createList(name:description:isPrivate:)](./createList\(name_description_isPrivate_\))
@@ -137,6 +146,7 @@
   - [pinList(\_:userId:)](./pinList\(__userId_\))
   - [postTweet(\_:)](./postTweet\(__\))
   - [quoteTweets(for:fields:expansions:paginationToken:maxResults:)](./quoteTweets\(for_fields_expansions_paginationToken_maxResults_\))
+  - [refreshOAuth2AccessToken(onlyIfExpired:)](./refreshOAuth2AccessToken\(onlyIfExpired_\))
   - [retweet(\_:userId:)](./retweet\(__userId_\))
   - [retweets(for:fields:expansions:paginationToken:maxResults:)](./retweets\(for_fields_expansions_paginationToken_maxResults_\))
   - [searchAllTweets(query:fields:expansions:endTime:startTime:maxResults:nextToken:sinceId:untilId:)](./searchAllTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\))
@@ -154,5 +164,12 @@
   - [userMentions(\_:fields:expansions:startTime:endTime:exclude:sinceId:untilId:paginationToken:maxResults:)](./userMentions\(__fields_expansions_startTime_endTime_exclude_sinceId_untilId_paginationToken_maxResults_\))
   - [userTimeline(\_:startTime:endTime:exclude:sinceId:untilId:fields:expansions:paginationToken:maxResults:)](./userTimeline\(__startTime_endTime_exclude_sinceId_untilId_fields_expansions_paginationToken_maxResults_\))
   - [volumeStream(fields:expansions:backfillMinutes:)](./volumeStream\(fields_expansions_backfillMinutes_\))
+
+</details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Twift](./Twift)
 
 </details>
