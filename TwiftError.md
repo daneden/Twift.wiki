@@ -44,14 +44,6 @@ This error is thrown when the called function expected an integer within a speci
 case RangeOutOfBoundsError(min: Int = 1, max: Int = 1000, fieldName: String, actual: Int)
 ```
 
-### `MissingUserID`
-
-This error is thrown when the function called expects a User ID but the caller did not provide one and one could not be found in the current Twift instance.
-
-``` swift
-case MissingUserID
-```
-
 ## Properties
 
 ### `errorDescription`
