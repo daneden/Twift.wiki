@@ -47,6 +47,8 @@
     An OAuth 2.0 user authentication object
   - [BlockResponse](./BlockResponse):
     A response object containing information relating to a block status.
+  - [BookmarkResponse](./BookmarkResponse):
+    A response object containing information relating to Bookmark-related API requests
   - [TwitterAPIError](./TwitterAPIError):
     An error returned from the Twitter API
   - [TwitterAPIManyErrors](./TwitterAPIManyErrors):
@@ -163,6 +165,12 @@
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
   - [unblockUser(sourceUserId:​targetUserId:​)](./unblockUser\(sourceUserId_targetUserId_\)):
     Causes the source user to block the target user. The source user ID must match the currently authenticated user ID.
+  - [getBookmarks(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getBookmarks\(for_fields_expansions_paginationToken_maxResults_\)):
+    Allows you to get an authenticated user's 800 most recent bookmarked Tweets.
+  - [addBookmark(\_:​userId:​)](./addBookmark\(__userId_\)):
+    Causes the user ID of an authenticated user identified in the path parameter to Bookmark the target Tweet
+  - [deleteBookmark(\_:​userId:​)](./deleteBookmark\(__userId_\)):
+    Allows a user or authenticated user ID to remove a Bookmark of a Tweet.
   - [getFollowing(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getFollowing\(__fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users the specified user ID is following.
   - [getFollowers(\_:​fields:​expansions:​paginationToken:​maxResults:​)](./getFollowers\(__fields_expansions_paginationToken_maxResults_\)):

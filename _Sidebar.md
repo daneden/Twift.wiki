@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [BlockResponse](./BlockResponse)
+  - [BookmarkResponse](./BookmarkResponse)
   - [CreatedListResponse](./CreatedListResponse)
   - [DeleteResponse](./DeleteResponse)
   - [FilteredStreamRule](./FilteredStreamRule)
@@ -101,11 +102,13 @@
 <summary>Global Functions</summary>
 
   - [addAltText(to:text:)](./addAltText\(to_text_\))
+  - [addBookmark(\_:userId:)](./addBookmark\(__userId_\))
   - [addListMember(\_:to:)](./addListMember\(__to_\))
   - [authenticateUser(clientId:redirectUri:scope:presentationContextProvider:)](./authenticateUser\(clientId_redirectUri_scope_presentationContextProvider_\))
   - [blockUser(sourceUserId:targetUserId:)](./blockUser\(sourceUserId_targetUserId_\))
   - [checkMediaUploadSuccessful(\_:)](./checkMediaUploadSuccessful\(__\))
   - [createList(name:description:isPrivate:)](./createList\(name_description_isPrivate_\))
+  - [deleteBookmark(\_:userId:)](./deleteBookmark\(__userId_\))
   - [deleteList(\_:)](./deleteList\(__\))
   - [deleteListMember(\_:from:)](./deleteListMember\(__from_\))
   - [deleteTweet(\_:)](./deleteTweet\(__\))
@@ -113,6 +116,7 @@
   - [followList(\_:userId:)](./followList\(__userId_\))
   - [followUser(sourceUserId:targetUserId:)](./followUser\(sourceUserId_targetUserId_\))
   - [getBlockedUsers(for:fields:expansions:paginationToken:maxResults:)](./getBlockedUsers\(for_fields_expansions_paginationToken_maxResults_\))
+  - [getBookmarks(for:fields:expansions:paginationToken:maxResults:)](./getBookmarks\(for_fields_expansions_paginationToken_maxResults_\))
   - [getFilteredStreamRules(ids:)](./getFilteredStreamRules\(ids_\))
   - [getFollowedLists(\_:fields:expansions:paginationToken:maxResults:)](./getFollowedLists\(__fields_expansions_paginationToken_maxResults_\))
   - [getFollowers(\_:fields:expansions:paginationToken:maxResults:)](./getFollowers\(__fields_expansions_paginationToken_maxResults_\))
