@@ -15,7 +15,7 @@ Equivalent to `GET /2/users/:id/blocking`.
 
 ## Parameters
 
-  - userId: The user ID whose blocked users you would like to retrieve. When set to `nil`, this method will try to use the currently-authenticated user's ID.
+  - userId: The user ID whose blocked users you would like to retrieve.
   - fields: Any additional fields to include on returned objects
   - expansions: Objects and their corresponding fields that should be expanded in the `includes` property
   - paginationToken: When iterating over pages of results, you can pass in the `nextToken` from the previously-returned value to get the next page of results
