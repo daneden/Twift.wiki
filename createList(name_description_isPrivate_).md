@@ -3,7 +3,7 @@
 Enables the authenticated user to create a new List.
 
 ``` swift
-public func createList(name: String, description: String? = "", isPrivate: Bool = false)
+public func createList(name: String, description: String? = nil, isPrivate: Bool = false)
 ```
 
 Equivalent to `POST /2/lists`
@@ -12,5 +12,5 @@ Equivalent to `POST /2/lists`
 
   - name: List name (required)
   - description: Description for the list (optional)
-  - private: Whether created list is private and viewable only by the authenticated user or publicly viewable
+  - private: Determines whether the list should be private
   - Returns: A response object containing the name and the ID of the list.

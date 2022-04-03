@@ -1,6 +1,6 @@
 # CreatedListResponse
 
-A response object pertaining to list created
+A response object containing information relating to newly-created lists
 
 ``` swift
 public struct CreatedListResponse: Codable 
