@@ -3,7 +3,7 @@
 Causes the user ID to unlike the target Tweet.
 
 ``` swift
-public func unlikeTweet(_ tweetId: Tweet.ID, userId: User.ID? = nil)
+public func unlikeTweet(_ tweetId: Tweet.ID, userId: User.ID)
 ```
 
 Equivalent to `DELETE /2/users/:user_id/likes/:tweet_id`

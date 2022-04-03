@@ -3,7 +3,7 @@
 Enables the authenticated user to pin a List.
 
 ``` swift
-public func pinList(_ listId: List.ID, userId: User.ID? = nil)
+public func pinList(_ listId: List.ID, userId: User.ID)
 ```
 
 Equivalent to `POST /2/users/:user_id/pinned_lists`

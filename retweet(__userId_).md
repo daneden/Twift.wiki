@@ -3,7 +3,7 @@
 Causes the user ID to Retweet the target Tweet
 
 ``` swift
-public func retweet(_ tweetId: Tweet.ID, userId: User.ID? = nil)
+public func retweet(_ tweetId: Tweet.ID, userId: User.ID)
 ```
 
 Equivalent to `POST /2/users/:user_id/retweets`

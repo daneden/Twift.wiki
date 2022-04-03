@@ -3,7 +3,7 @@
 Allows you to get an authenticated user's 800 most recent bookmarked Tweets.
 
 ``` swift
-public func getBookmarks(for userId: User.ID? = nil,
+public func getBookmarks(for userId: User.ID,
                            fields: Set<Tweet.Field> = [],
                            expansions: [Tweet.Expansions] = [],
                            paginationToken: String? = nil,

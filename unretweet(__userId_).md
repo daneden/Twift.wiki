@@ -3,7 +3,7 @@
 Causes the user ID to remove the Retweet of a Tweet
 
 ``` swift
-public func unretweet(_ tweetId: Tweet.ID, userId: User.ID? = nil)
+public func unretweet(_ tweetId: Tweet.ID, userId: User.ID)
 ```
 
 Equivalent to `DELETE /2/users/:user_id/retweets/:tweet_id`

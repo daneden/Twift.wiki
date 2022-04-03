@@ -3,7 +3,7 @@
 Returns all Lists owned by the specified user.
 
 ``` swift
-public func getUserOwnedLists(_ userId: User.ID? = nil,
+public func getUserOwnedLists(_ userId: User.ID,
                                 fields: Set<List.Field> = [],
                                 expansions: [List.Expansions] = [],
                                 paginationToken: String? = nil,

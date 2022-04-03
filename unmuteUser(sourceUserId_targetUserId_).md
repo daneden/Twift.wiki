@@ -3,7 +3,7 @@
 Causes the source user to mute the target user. The source user ID must match the currently authenticated user ID.
 
 ``` swift
-public func unmuteUser(sourceUserId: User.ID? = nil, targetUserId: User.ID)
+public func unmuteUser(sourceUserId: User.ID, targetUserId: User.ID)
 ```
 
 Equivalent to `DELETE /2/users/:source_user_id/muting/:target_user_id`

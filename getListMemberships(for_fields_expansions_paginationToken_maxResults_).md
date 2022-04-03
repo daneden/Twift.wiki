@@ -3,7 +3,7 @@
 Returns all Lists a specified user is a member of.
 
 ``` swift
-public func getListMemberships(for userId: User.ID? = nil,
+public func getListMemberships(for userId: User.ID,
                                  fields: Set<List.Field> = [],
                                  expansions: [List.Expansions] = [],
                                  paginationToken: String? = nil,
