@@ -4,8 +4,8 @@ Returns the details of a specified List.
 
 ``` swift
 public func getList(_ listId: List.ID,
-                      fields: Set<List.Field>,
-                      expansions: [List.Expansions]
+                      fields: Set<List.Field> = [],
+                      expansions: [List.Expansions] = []
   )
 ```
 

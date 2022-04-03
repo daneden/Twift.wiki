@@ -4,8 +4,8 @@ Returns a list of Tweets from the specified List.
 
 ``` swift
 public func getListTweets(_ listId: List.ID,
-                            fields: Set<Tweet.Field>,
-                            expansions: [Tweet.Expansions],
+                            fields: Set<Tweet.Field> = [],
+                            expansions: [Tweet.Expansions] = [],
                             paginationToken: String? = nil,
                             maxResults: Int = 100
   )

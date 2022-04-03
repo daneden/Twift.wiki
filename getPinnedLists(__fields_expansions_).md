@@ -5,7 +5,7 @@ Returns all Lists a specified user has pinned.
 ``` swift
 public func getPinnedLists(_ userId: User.ID? = nil,
                                fields: Set<List.Field> = [],
-                               expansions: [List.Expansions]
+                               expansions: [List.Expansions] = []
   )
 ```
 
