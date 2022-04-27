@@ -52,6 +52,12 @@ The resource type for the resource (if any) where the error originated
 public let resourceType: String?
 ```
 
+### `errors`
+
+``` swift
+public let errors: [ErrorDetail]?
+```
+
 ### `errorDescription`
 
 The human-readable description for the error

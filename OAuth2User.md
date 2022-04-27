@@ -18,6 +18,12 @@ public struct OAuth2User: Decodable
 public init(from decoder: Decoder) throws 
 ```
 
+### `init(accessToken:refreshToken:expiresIn:scope:)`
+
+``` swift
+public init(accessToken: String, refreshToken: String? = nil, expiresIn: TimeInterval = 7200, scope: Set<OAuth2Scope>) 
+```
+
 ## Properties
 
 ### `clientId`

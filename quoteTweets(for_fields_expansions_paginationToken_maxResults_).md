@@ -4,8 +4,8 @@ Returns Quote Tweets for a Tweet specified by the requested Tweet ID.
 
 ``` swift
 public func quoteTweets(for tweetId: Tweet.ID,
-                          fields: Set<Tweet.Field>,
-                          expansions: [Tweet.Expansions],
+                          fields: Set<Tweet.Field> = [],
+                          expansions: [Tweet.Expansions] = [],
                           paginationToken: String? = nil,
                           maxResults: Int = 10
   )

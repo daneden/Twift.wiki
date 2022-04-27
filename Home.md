@@ -51,8 +51,7 @@
     A response object containing information relating to Bookmark-related API requests
   - [TwitterAPIError](./TwitterAPIError):
     An error returned from the Twitter API
-  - [TwitterAPIManyErrors](./TwitterAPIManyErrors):
-    An array of errors returned from the Twitter API
+  - [ErrorDetail](./ErrorDetail)
   - [FollowResponse](./FollowResponse):
     A response object containing information relating to a follow status.
   - [LikeResponse](./LikeResponse):

@@ -4,8 +4,8 @@ Returns a variety of information about a single Space specified by the requested
 
 ``` swift
 public func getSpace(_ id: Space.ID,
-                       fields: Set<Space.Field>,
-                       expansions: [Space.Expansions]
+                       fields: Set<Space.Field> = [],
+                       expansions: [Space.Expansions] = []
   )
 ```
 

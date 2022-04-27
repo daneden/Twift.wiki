@@ -4,8 +4,8 @@ Returns details about multiple Spaces. Up to 100 comma-separated Spaces IDs can 
 
 ``` swift
 public func getSpaces(_ ids: [Space.ID],
-                       fields: Set<Space.Field>,
-                       expansions: [Space.Expansions]
+                       fields: Set<Space.Field> = [],
+                       expansions: [Space.Expansions] = []
   )
 ```
 

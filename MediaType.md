@@ -33,3 +33,18 @@ Photo media type
 ``` swift
 case photo
 ```
+
+### `string`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+Used exclusively for the test suite
+
+``` swift
+case string
+```
+
+</dd>
+</dl>

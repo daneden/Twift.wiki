@@ -5,7 +5,7 @@ Return live or scheduled Spaces matching your specified search terms. This endpo
 ``` swift
 public func searchSpaces(query: String,
                            fields: Set<Space.Field> = [],
-                           expansions: [Space.Expansions],
+                           expansions: [Space.Expansions] = [],
                            state: SearchSpacesState = .all
   )
 ```

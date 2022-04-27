@@ -5,7 +5,7 @@ Allows you to get information about a user’s liked Tweets.
 ``` swift
 public func getLikedTweets(for userId: User.ID,
                              fields: Set<Tweet.Field> = [],
-                             expansions: [Tweet.Expansions],
+                             expansions: [Tweet.Expansions] = [],
                              paginationToken: String? = nil,
                              maxResults: Int = 10
   )
