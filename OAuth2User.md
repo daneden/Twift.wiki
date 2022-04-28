@@ -3,22 +3,26 @@
 An OAuth 2.0 user authentication object
 
 ``` swift
-public struct OAuth2User: Decodable 
+public struct OAuth2User: Codable 
 ```
 
 ## Inheritance
 
-`Decodable`
+`Codable`
 
 ## Initializers
 
 ### `init(from:)`
+
+Initialises a new OAuth2User object from a decoder
 
 ``` swift
 public init(from decoder: Decoder) throws 
 ```
 
 ### `init(accessToken:refreshToken:expiresIn:scope:)`
+
+Convenience initialiser for creating a new OAuth2User from known values
 
 ``` swift
 public init(accessToken: String, refreshToken: String? = nil, expiresIn: TimeInterval = 7200, scope: Set<OAuth2Scope>) 
@@ -72,4 +76,14 @@ Whether or not the access token has expired (i.e. whether `expiresAt` is in the 
 
 ``` swift
 public var expired: Bool 
+```
+
+## Methods
+
+### `encode(to:)`
+
+Encodes the OAuth2User instance to an encoder
+
+``` swift
+public func encode(to encoder: Encoder) throws 
 ```
