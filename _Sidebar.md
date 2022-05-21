@@ -154,6 +154,7 @@
   - [refreshOAuth2AccessToken(onlyIfExpired:)](./refreshOAuth2AccessToken\(onlyIfExpired_\))
   - [retweet(\_:userId:)](./retweet\(__userId_\))
   - [retweets(for:fields:expansions:paginationToken:maxResults:)](./retweets\(for_fields_expansions_paginationToken_maxResults_\))
+  - [reverseChronologicalTimeline(\_:fields:expansions:startTime:endTime:exclude:sinceId:untilId:paginationToken:maxResults:)](./reverseChronologicalTimeline\(__fields_expansions_startTime_endTime_exclude_sinceId_untilId_paginationToken_maxResults_\))
   - [searchAllTweets(query:fields:expansions:endTime:startTime:maxResults:nextToken:sinceId:untilId:)](./searchAllTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\))
   - [searchRecentTweets(query:fields:expansions:endTime:startTime:maxResults:nextToken:sinceId:untilId:)](./searchRecentTweets\(query_fields_expansions_endTime_startTime_maxResults_nextToken_sinceId_untilId_\))
   - [searchSpaces(query:fields:expansions:state:)](./searchSpaces\(query_fields_expansions_state_\))

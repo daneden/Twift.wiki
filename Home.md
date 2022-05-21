@@ -274,6 +274,7 @@
     Returns Tweets composed by a single user, specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, the most recent 3,200 Tweets can be retrieved.
   - [userMentions(\_:​fields:​expansions:​startTime:​endTime:​exclude:​sinceId:​untilId:​paginationToken:​maxResults:​)](./userMentions\(__fields_expansions_startTime_endTime_exclude_sinceId_untilId_paginationToken_maxResults_\)):
     Returns Tweets mentioning a single user specified by the requested user ID. By default, the most recent ten Tweets are returned per request. Using pagination, up to the most recent 800 Tweets can be retrieved.
+  - [reverseChronologicalTimeline(\_:​fields:​expansions:​startTime:​endTime:​exclude:​sinceId:​untilId:​paginationToken:​maxResults:​)](./reverseChronologicalTimeline\(__fields_expansions_startTime_endTime_exclude_sinceId_untilId_paginationToken_maxResults_\))
   - [deleteTweet(\_:​)](./deleteTweet\(__\)):
     Allows a user or authenticated user ID to delete a Tweet.
   - [postTweet(\_:​)](./postTweet\(__\)):
