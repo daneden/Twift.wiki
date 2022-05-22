@@ -15,7 +15,7 @@ public enum MediaType: String, Codable, RawRepresentable
 Animated .gif media type
 
 ``` swift
-case animatedGif
+case animatedGif = "animated_gif"
 ```
 
 ### `video`
