@@ -160,6 +160,8 @@
 
   - [authenticateUser(clientId:​redirectUri:​scope:​presentationContextProvider:​)](./authenticateUser\(clientId_redirectUri_scope_presentationContextProvider_\)):
     Authenticates the user using Twitter's OAuth 2.0 PKCE flow.
+  - [authenticateUser(clientId:​redirectUri:​scope:​presentationContextProvider:​)](./authenticateUser\(clientId_redirectUri_scope_presentationContextProvider_\)):
+    Authenticates the user using Twitter's OAuth 2.0 PKCE flow.
   - [getBlockedUsers(for:​fields:​expansions:​paginationToken:​maxResults:​)](./getBlockedUsers\(for_fields_expansions_paginationToken_maxResults_\)):
     Returns a list of users who are blocked by the specified user ID.
   - [blockUser(sourceUserId:​targetUserId:​)](./blockUser\(sourceUserId_targetUserId_\)):
