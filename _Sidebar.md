@@ -96,6 +96,7 @@
 <summary>Global Variables</summary>
 
   - [authenticationType](./authenticationType)
+  - [oauthUser](./oauthUser)
 
 </details>
 

@@ -298,11 +298,13 @@
     Returns a variety of information about one or more users specified by the requested usernames (handles).
   - [refreshOAuth2AccessToken(onlyIfExpired:​)](./refreshOAuth2AccessToken\(onlyIfExpired_\)):
     Refreshes the OAuth 2.0 token, optionally forcing a refresh even if the token is still valid
+    After a successful refresh, a user-defined callback is performed. (optional)
 
 # Global Variables
 
   - [authenticationType](./authenticationType):
     The type of authentication access for this Twift instance
+  - [oauthUser](./oauthUser)
 
 # Extensions
 

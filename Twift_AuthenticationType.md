@@ -25,7 +25,7 @@ User credentials can be obtained by calling `Twift.Authentication().requestUserC
 OAuth 2.0 User Context authentication.
 
 ``` swift
-case oauth2UserAuth(_ oauth2User: OAuth2User)
+case oauth2UserAuth(_ oauth2User: OAuth2User, onRefresh: ((OAuth2User) -> Void)?)
 ```
 
 When this authentication method is used, the `oauth2User` access token may be automatically refreshed by the client if it has expired.
