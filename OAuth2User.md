@@ -20,12 +20,12 @@ Initialises a new OAuth2User object from a decoder
 public init(from decoder: Decoder) throws 
 ```
 
-### `init(accessToken:refreshToken:expiresIn:scope:)`
+### `init(accessToken:refreshToken:clientId:expiresIn:scope:)`
 
 Convenience initialiser for creating a new OAuth2User from known values
 
 ``` swift
-public init(accessToken: String, refreshToken: String? = nil, expiresIn: TimeInterval = 7200, scope: Set<OAuth2Scope>) 
+public init(accessToken: String, refreshToken: String? = nil, clientId: String? = nil, expiresIn: TimeInterval = 7200, scope: Set<OAuth2Scope>) 
 ```
 
 ## Properties
