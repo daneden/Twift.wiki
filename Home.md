@@ -96,6 +96,7 @@
     Media refers to any image, GIF, or video attached to a Tweet. The media object is not a primary object on any endpoint, but can be found and expanded in the Tweet object.
   - [Media.Metrics](./Media_Metrics)
   - [Media.PublicMetrics](./Media_PublicMetrics)
+  - [Media.Variant](./Media_Variant)
   - [Place](./Place):
     The place tagged in a Tweet is not a primary object on any endpoint, but can be found and expanded in the Tweet resource.
   - [GeoJSON](./GeoJSON)

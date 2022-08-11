@@ -134,3 +134,11 @@ URL to the media content
 ``` swift
 public let url: URL?
 ```
+
+### `variants`
+
+Each media object may have multiple display or playback variants, with different resolutions or formats
+
+``` swift
+public let variants: [Variant]?
+```

@@ -23,6 +23,7 @@
   - [Media](./Media)
   - [Media.Metrics](./Media.Metrics)
   - [Media.PublicMetrics](./Media.PublicMetrics)
+  - [Media.Variant](./Media.Variant)
   - [MediaCategory](./MediaCategory)
   - [MediaType](./MediaType)
   - [MediaUploadResponse](./MediaUploadResponse)
