@@ -23,7 +23,7 @@ public var bitRate: Int?
 Type of media
 
 ``` swift
-public var contentType: MediaType
+public var contentType: String
 ```
 
 ### `url`
