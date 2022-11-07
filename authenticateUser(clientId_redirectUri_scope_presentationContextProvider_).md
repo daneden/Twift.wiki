@@ -28,7 +28,8 @@ A tuple containing the authenticated user access tokens or any encoutered error.
 Authenticates the user using Twitter's OAuth 2.0 PKCE flow.
 
 ``` swift
-public func authenticateUser(clientId: String,
+@MainActor
+  public func authenticateUser(clientId: String,
                                redirectUri: URL,
                                scope: Set<OAuth2Scope>,
                                presentationContextProvider: ASWebAuthenticationPresentationContextProviding? = nil
